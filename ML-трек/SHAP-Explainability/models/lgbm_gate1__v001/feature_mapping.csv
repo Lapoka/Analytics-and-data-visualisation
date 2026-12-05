@@ -1,0 +1,1100 @@
+﻿feature_index;feature;source_column;transformer;last_step
+0;Создан: hour;Создан;datetime;DateTimeFeatures
+1;Создан: dayofweek;Создан;datetime;DateTimeFeatures
+2;Создан: weekend;Создан;datetime;DateTimeFeatures
+3;event_duration_s;event_duration_s;numeric;QuantileTransformer
+4;create_lag_s;create_lag_s;numeric;QuantileTransformer
+5;event_age_days;event_age_days;numeric;QuantileTransformer
+6;len_src;len_src;numeric;QuantileTransformer
+7;len_dst;len_dst;numeric;QuantileTransformer
+8;len_suser;len_suser;numeric;QuantileTransformer
+9;len_duser;len_duser;numeric;QuantileTransformer
+10;len_CMDLINE;len_CMDLINE;numeric;QuantileTransformer
+11;len_Команда;len_Команда;numeric;QuantileTransformer
+12;len_commandName;len_commandName;numeric;QuantileTransformer
+13;len_processName;len_processName;numeric;QuantileTransformer
+14;len_FilePath;len_FilePath;numeric;QuantileTransformer
+15;len_FileName;len_FileName;numeric;QuantileTransformer
+16;len_objectLinks;len_objectLinks;numeric;QuantileTransformer
+17;len_Алерт;len_Алерт;numeric;QuantileTransformer
+18;len_Значение Инцидента (группировка);len_Значение Инцидента (группировка);numeric;QuantileTransformer
+19;len_Значение Атаки (группировка);len_Значение Атаки (группировка);numeric;QuantileTransformer
+20;n_rules;n_rules;numeric;QuantileTransformer
+21;is_business_hours;is_business_hours;numeric;QuantileTransformer
+22;is_night;is_night;numeric;QuantileTransformer
+23;alert_chars;alert_chars;numeric;QuantileTransformer
+24;alert_words;alert_words;numeric;QuantileTransformer
+25;cmd_chars;cmd_chars;numeric;QuantileTransformer
+26;cmd_words;cmd_words;numeric;QuantileTransformer
+27;cmd_entropy;cmd_entropy;numeric;QuantileTransformer
+28;cmd_flags;cmd_flags;numeric;QuantileTransformer
+29;cmd_has_url;cmd_has_url;numeric;QuantileTransformer
+30;cmd_has_b64;cmd_has_b64;numeric;QuantileTransformer
+31;cmd_has_pipe;cmd_has_pipe;numeric;QuantileTransformer
+32;path_depth;path_depth;numeric;QuantileTransformer
+33;path_in_temp;path_in_temp;numeric;QuantileTransformer
+34;ip_count_src;ip_count_src;numeric;QuantileTransformer
+35;ip_count_dst;ip_count_dst;numeric;QuantileTransformer
+36;src_is_private;src_is_private;numeric;QuantileTransformer
+37;dst_is_private;dst_is_private;numeric;QuantileTransformer
+38;dst_external_count;dst_external_count;numeric;QuantileTransformer
+39;host_depth;host_depth;numeric;QuantileTransformer
+40;host_is_server;host_is_server;numeric;QuantileTransformer
+41;has_suser;has_suser;numeric;QuantileTransformer
+42;has_duser;has_duser;numeric;QuantileTransformer
+43;has_malicious;has_malicious;numeric;QuantileTransformer
+44;freq_Наименование;freq_Наименование;numeric;QuantileTransformer
+45;freq_Вендор;freq_Вендор;numeric;QuantileTransformer
+46;CMDLINE: and;CMDLINE;text_CMDLINE;TfidfVectorizer
+47;CMDLINE: catch;CMDLINE;text_CMDLINE;TfidfVectorizer
+48;CMDLINE: cimsession;CMDLINE;text_CMDLINE;TfidfVectorizer
+49;CMDLINE: cimsessionoption;CMDLINE;text_CMDLINE;TfidfVectorizer
+50;CMDLINE: computername;CMDLINE;text_CMDLINE;TfidfVectorizer
+51;CMDLINE: dcom;CMDLINE;text_CMDLINE;TfidfVectorizer
+52;CMDLINE: else;CMDLINE;text_CMDLINE;TfidfVectorizer
+53;CMDLINE: eq;CMDLINE;text_CMDLINE;TfidfVectorizer
+54;CMDLINE: erroraction;CMDLINE;text_CMDLINE;TfidfVectorizer
+55;CMDLINE: false;CMDLINE;text_CMDLINE;TfidfVectorizer
+56;CMDLINE: finally;CMDLINE;text_CMDLINE;TfidfVectorizer
+57;CMDLINE: from;CMDLINE;text_CMDLINE;TfidfVectorizer
+58;CMDLINE: function;CMDLINE;text_CMDLINE;TfidfVectorizer
+59;CMDLINE: get-cimsession;CMDLINE;text_CMDLINE;TfidfVectorizer
+60;CMDLINE: get-wmiobject;CMDLINE;text_CMDLINE;TfidfVectorizer
+61;CMDLINE: gt;CMDLINE;text_CMDLINE;TfidfVectorizer
+62;CMDLINE: if;CMDLINE;text_CMDLINE;TfidfVectorizer
+63;CMDLINE: in;CMDLINE;text_CMDLINE;TfidfVectorizer
+64;CMDLINE: instancename;CMDLINE;text_CMDLINE;TfidfVectorizer
+65;CMDLINE: is;CMDLINE;text_CMDLINE;TfidfVectorizer
+66;CMDLINE: key;CMDLINE;text_CMDLINE;TfidfVectorizer
+67;CMDLINE: microsoft;CMDLINE;text_CMDLINE;TfidfVectorizer
+68;CMDLINE: name;CMDLINE;text_CMDLINE;TfidfVectorizer
+69;CMDLINE: namespace;CMDLINE;text_CMDLINE;TfidfVectorizer
+70;CMDLINE: ne;CMDLINE;text_CMDLINE;TfidfVectorizer
+71;CMDLINE: new-cimsession;CMDLINE;text_CMDLINE;TfidfVectorizer
+72;CMDLINE: new-cimsessionoption;CMDLINE;text_CMDLINE;TfidfVectorizer
+73;CMDLINE: null;CMDLINE;text_CMDLINE;TfidfVectorizer
+74;CMDLINE: oinstance;CMDLINE;text_CMDLINE;TfidfVectorizer
+75;CMDLINE: or;CMDLINE;text_CMDLINE;TfidfVectorizer
+76;CMDLINE: param;CMDLINE;text_CMDLINE;TfidfVectorizer
+77;CMDLINE: path;CMDLINE;text_CMDLINE;TfidfVectorizer
+78;CMDLINE: protocol;CMDLINE;text_CMDLINE;TfidfVectorizer
+79;CMDLINE: query;CMDLINE;text_CMDLINE;TfidfVectorizer
+80;CMDLINE: return;CMDLINE;text_CMDLINE;TfidfVectorizer
+81;CMDLINE: returns;CMDLINE;text_CMDLINE;TfidfVectorizer
+82;CMDLINE: root;CMDLINE;text_CMDLINE;TfidfVectorizer
+83;CMDLINE: select;CMDLINE;text_CMDLINE;TfidfVectorizer
+84;CMDLINE: sessionoption;CMDLINE;text_CMDLINE;TfidfVectorizer
+85;CMDLINE: silentlycontinue;CMDLINE;text_CMDLINE;TfidfVectorizer
+86;CMDLINE: sinstancequery;CMDLINE;text_CMDLINE;TfidfVectorizer
+87;CMDLINE: snamespace;CMDLINE;text_CMDLINE;TfidfVectorizer
+88;CMDLINE: stargetcomputer;CMDLINE;text_CMDLINE;TfidfVectorizer
+89;CMDLINE: string;CMDLINE;text_CMDLINE;TfidfVectorizer
+90;CMDLINE: the;CMDLINE;text_CMDLINE;TfidfVectorizer
+91;CMDLINE: to;CMDLINE;text_CMDLINE;TfidfVectorizer
+92;CMDLINE: true;CMDLINE;text_CMDLINE;TfidfVectorizer
+93;CMDLINE: value;CMDLINE;text_CMDLINE;TfidfVectorizer
+94;CMDLINE: windows;CMDLINE;text_CMDLINE;TfidfVectorizer
+95;CMDLINE: wmi;CMDLINE;text_CMDLINE;TfidfVectorizer
+96;Команда: administrator;Команда;text_Команда;TfidfVectorizer
+97;Команда: and;Команда;text_Команда;TfidfVectorizer
+98;Команда: attack;Команда;text_Команда;TfidfVectorizer
+99;Команда: attempt;Команда;text_Команда;TfidfVectorizer
+100;Команда: cimsession;Команда;text_Команда;TfidfVectorizer
+101;Команда: cimsessionoption;Команда;text_Команда;TfidfVectorizer
+102;Команда: computername;Команда;text_Команда;TfidfVectorizer
+103;Команда: erroraction;Команда;text_Команда;TfidfVectorizer
+104;Команда: function;Команда;text_Команда;TfidfVectorizer
+105;Команда: gain;Команда;text_Команда;TfidfVectorizer
+106;Команда: if;Команда;text_Команда;TfidfVectorizer
+107;Команда: in;Команда;text_Команда;TfidfVectorizer
+108;Команда: name;Команда;text_Команда;TfidfVectorizer
+109;Команда: namespace;Команда;text_Команда;TfidfVectorizer
+110;Команда: null;Команда;text_Команда;TfidfVectorizer
+111;Команда: param;Команда;text_Команда;TfidfVectorizer
+112;Команда: privileges;Команда;text_Команда;TfidfVectorizer
+113;Команда: ptsecurity;Команда;text_Команда;TfidfVectorizer
+114;Команда: query;Команда;text_Команда;TfidfVectorizer
+115;Команда: return;Команда;text_Команда;TfidfVectorizer
+116;Команда: silentlycontinue;Команда;text_Команда;TfidfVectorizer
+117;Команда: sinstancequery;Команда;text_Команда;TfidfVectorizer
+118;Команда: snamespace;Команда;text_Команда;TfidfVectorizer
+119;Команда: stargetcomputer;Команда;text_Команда;TfidfVectorizer
+120;Команда: string;Команда;text_Команда;TfidfVectorizer
+121;Команда: sysmon;Команда;text_Команда;TfidfVectorizer
+122;Команда: the;Команда;text_Команда;TfidfVectorizer
+123;Команда: to;Команда;text_Команда;TfidfVectorizer
+124;Команда: windows;Команда;text_Команда;TfidfVectorizer
+125;Команда: wmi;Команда;text_Команда;TfidfVectorizer
+126;Команда: атак;Команда;text_Команда;TfidfVectorizer
+127;Команда: для;Команда;text_Команда;TfidfVectorizer
+128;Команда: инициировано;Команда;text_Команда;TfidfVectorizer
+129;Команда: источник;Команда;text_Команда;TfidfVectorizer
+130;Команда: класса;Команда;text_Команда;TfidfVectorizer
+131;Команда: на;Команда;text_Команда;TfidfVectorizer
+132;Команда: обнаружена;Команда;text_Команда;TfidfVectorizer
+133;Команда: обнаружения;Команда;text_Команда;TfidfVectorizer
+134;Команда: пользователем;Команда;text_Команда;TfidfVectorizer
+135;Команда: пользователь;Команда;text_Команда;TfidfVectorizer
+136;Команда: правила;Команда;text_Команда;TfidfVectorizer
+137;Команда: процесс;Команда;text_Команда;TfidfVectorizer
+138;Команда: процесса;Команда;text_Команда;TfidfVectorizer
+139;Команда: системе;Команда;text_Команда;TfidfVectorizer
+140;Команда: создание;Команда;text_Команда;TfidfVectorizer
+141;Команда: сработка;Команда;text_Команда;TfidfVectorizer
+142;Команда: узел;Команда;text_Команда;TfidfVectorizer
+143;Команда: узле;Команда;text_Команда;TfidfVectorizer
+144;Команда: хосте;Команда;text_Команда;TfidfVectorizer
+145;Команда: цель;Команда;text_Команда;TfidfVectorizer
+146;commandName: and;commandName;text_commandName;TfidfVectorizer
+147;commandName: catch;commandName;text_commandName;TfidfVectorizer
+148;commandName: cdxml;commandName;text_commandName;TfidfVectorizer
+149;commandName: cimsession;commandName;text_commandName;TfidfVectorizer
+150;commandName: cimsessionoption;commandName;text_commandName;TfidfVectorizer
+151;commandName: computername;commandName;text_commandName;TfidfVectorizer
+152;commandName: else;commandName;text_commandName;TfidfVectorizer
+153;commandName: eq;commandName;text_commandName;TfidfVectorizer
+154;commandName: error;commandName;text_commandName;TfidfVectorizer
+155;commandName: erroraction;commandName;text_commandName;TfidfVectorizer
+156;commandName: false;commandName;text_commandName;TfidfVectorizer
+157;commandName: finally;commandName;text_commandName;TfidfVectorizer
+158;commandName: for;commandName;text_commandName;TfidfVectorizer
+159;commandName: from;commandName;text_commandName;TfidfVectorizer
+160;commandName: function;commandName;text_commandName;TfidfVectorizer
+161;commandName: get-wmiobject;commandName;text_commandName;TfidfVectorizer
+162;commandName: if;commandName;text_commandName;TfidfVectorizer
+163;commandName: in;commandName;text_commandName;TfidfVectorizer
+164;commandName: instancename;commandName;text_commandName;TfidfVectorizer
+165;commandName: is;commandName;text_commandName;TfidfVectorizer
+166;commandName: key;commandName;text_commandName;TfidfVectorizer
+167;commandName: msg;commandName;text_commandName;TfidfVectorizer
+168;commandName: name;commandName;text_commandName;TfidfVectorizer
+169;commandName: namespace;commandName;text_commandName;TfidfVectorizer
+170;commandName: ne;commandName;text_commandName;TfidfVectorizer
+171;commandName: new-object;commandName;text_commandName;TfidfVectorizer
+172;commandName: none;commandName;text_commandName;TfidfVectorizer
+173;commandName: null;commandName;text_commandName;TfidfVectorizer
+174;commandName: object;commandName;text_commandName;TfidfVectorizer
+175;commandName: oinstance;commandName;text_commandName;TfidfVectorizer
+176;commandName: or;commandName;text_commandName;TfidfVectorizer
+177;commandName: param;commandName;text_commandName;TfidfVectorizer
+178;commandName: parameter;commandName;text_commandName;TfidfVectorizer
+179;commandName: parametersetname;commandName;text_commandName;TfidfVectorizer
+180;commandName: path;commandName;text_commandName;TfidfVectorizer
+181;commandName: query;commandName;text_commandName;TfidfVectorizer
+182;commandName: return;commandName;text_commandName;TfidfVectorizer
+183;commandName: returns;commandName;text_commandName;TfidfVectorizer
+184;commandName: select;commandName;text_commandName;TfidfVectorizer
+185;commandName: silentlycontinue;commandName;text_commandName;TfidfVectorizer
+186;commandName: sinstancequery;commandName;text_commandName;TfidfVectorizer
+187;commandName: snamespace;commandName;text_commandName;TfidfVectorizer
+188;commandName: stargetcomputer;commandName;text_commandName;TfidfVectorizer
+189;commandName: string;commandName;text_commandName;TfidfVectorizer
+190;commandName: the;commandName;text_commandName;TfidfVectorizer
+191;commandName: to;commandName;text_commandName;TfidfVectorizer
+192;commandName: true;commandName;text_commandName;TfidfVectorizer
+193;commandName: value;commandName;text_commandName;TfidfVectorizer
+194;commandName: windows;commandName;text_commandName;TfidfVectorizer
+195;commandName: wmi;commandName;text_commandName;TfidfVectorizer
+196;processName: advanced_ip_scanner.exe;processName;text_processName;TfidfVectorizer
+197;processName: anydesk.exe;processName;text_processName;TfidfVectorizer
+198;processName: arp.exe;processName;text_processName;TfidfVectorizer
+199;processName: bash;processName;text_processName;TfidfVectorizer
+200;processName: cat;processName;text_processName;TfidfVectorizer
+201;processName: chmod;processName;text_processName;TfidfVectorizer
+202;processName: cmd.exe;processName;text_processName;TfidfVectorizer
+203;processName: curl.exe;processName;text_processName;TfidfVectorizer
+204;processName: dismhost.exe;processName;text_processName;TfidfVectorizer
+205;processName: docker;processName;text_processName;TfidfVectorizer
+206;processName: explorer.exe;processName;text_processName;TfidfVectorizer
+207;processName: gpresult.exe;processName;text_processName;TfidfVectorizer
+208;processName: hh.exe;processName;text_processName;TfidfVectorizer
+209;processName: hostname.exe;processName;text_processName;TfidfVectorizer
+210;processName: icacls.exe;processName;text_processName;TfidfVectorizer
+211;processName: mmc.exe;processName;text_processName;TfidfVectorizer
+212;processName: msiexec.exe;processName;text_processName;TfidfVectorizer
+213;processName: ncat.exe;processName;text_processName;TfidfVectorizer
+214;processName: net.exe;processName;text_processName;TfidfVectorizer
+215;processName: net1.exe;processName;text_processName;TfidfVectorizer
+216;processName: netsh.exe;processName;text_processName;TfidfVectorizer
+217;processName: none;processName;text_processName;TfidfVectorizer
+218;processName: notepad.exe;processName;text_processName;TfidfVectorizer
+219;processName: plink.exe;processName;text_processName;TfidfVectorizer
+220;processName: powershell.exe;processName;text_processName;TfidfVectorizer
+221;processName: psexec.exe;processName;text_processName;TfidfVectorizer
+222;processName: python.exe;processName;text_processName;TfidfVectorizer
+223;processName: quser.exe;processName;text_processName;TfidfVectorizer
+224;processName: qwinsta.exe;processName;text_processName;TfidfVectorizer
+225;processName: reg.exe;processName;text_processName;TfidfVectorizer
+226;processName: regsvr32.exe;processName;text_processName;TfidfVectorizer
+227;processName: rm;processName;text_processName;TfidfVectorizer
+228;processName: rundll32.exe;processName;text_processName;TfidfVectorizer
+229;processName: runonce.exe;processName;text_processName;TfidfVectorizer
+230;processName: sc.exe;processName;text_processName;TfidfVectorizer
+231;processName: schtasks.exe;processName;text_processName;TfidfVectorizer
+232;processName: securityhealthhost.exe;processName;text_processName;TfidfVectorizer
+233;processName: ssh-agent.exe;processName;text_processName;TfidfVectorizer
+234;processName: sshd;processName;text_processName;TfidfVectorizer
+235;processName: systemctl;processName;text_processName;TfidfVectorizer
+236;processName: taskmgr.exe;processName;text_processName;TfidfVectorizer
+237;processName: telnet.exe;processName;text_processName;TfidfVectorizer
+238;processName: vmnetcfg.exe;processName;text_processName;TfidfVectorizer
+239;processName: vsls-agent.exe;processName;text_processName;TfidfVectorizer
+240;processName: vstest.console.exe;processName;text_processName;TfidfVectorizer
+241;processName: wget;processName;text_processName;TfidfVectorizer
+242;processName: who;processName;text_processName;TfidfVectorizer
+243;processName: whoami.exe;processName;text_processName;TfidfVectorizer
+244;processName: wireguard.exe;processName;text_processName;TfidfVectorizer
+245;processName: wmic.exe;processName;text_processName;TfidfVectorizer
+246;Имя родителя процесса: _unins.tmp;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+247;Имя родителя процесса: anydesk.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+248;Имя родителя процесса: bash.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+249;Имя родителя процесса: browser.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+250;Имя родителя процесса: chrome.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+251;Имя родителя процесса: cleanmgr.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+252;Имя родителя процесса: cmd.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+253;Имя родителя процесса: code.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+254;Имя родителя процесса: codesetup-stable-258e40fedc6cb8edf399a463ce3a9d32e7e1f6f3.tmp;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+255;Имя родителя процесса: control.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+256;Имя родителя процесса: crack.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+257;Имя родителя процесса: devenv.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+258;Имя родителя процесса: exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+259;Имя родителя процесса: explorer.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+260;Имя родителя процесса: figma.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+261;Имя родителя процесса: helper.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+262;Имя родителя процесса: idea64.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+263;Имя родителя процесса: iexplore.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+264;Имя родителя процесса: java.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+265;Имя родителя процесса: kmsauto;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+266;Имя родителя процесса: launchtm.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+267;Имя родителя процесса: mattermost.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+268;Имя родителя процесса: mongodbcompass.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+269;Имя родителя процесса: msedge.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+270;Имя родителя процесса: msi.terminalserver.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+271;Имя родителя процесса: net.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+272;Имя родителя процесса: node.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+273;Имя родителя процесса: none;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+274;Имя родителя процесса: outline-client.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+275;Имя родителя процесса: powershell.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+276;Имя родителя процесса: pycharm64.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+277;Имя родителя процесса: python.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+278;Имя родителя процесса: rdpinit.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+279;Имя родителя процесса: regsvr32.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+280;Имя родителя процесса: rundll32.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+281;Имя родителя процесса: runtimebroker.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+282;Имя родителя процесса: servicehub.testwindowstorehost.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+283;Имя родителя процесса: setup.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+284;Имя родителя процесса: sh.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+285;Имя родителя процесса: ssh-agent.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+286;Имя родителя процесса: svchost.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+287;Имя родителя процесса: systemsettings.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+288;Имя родителя процесса: un_a.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+289;Имя родителя процесса: updater1c.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+290;Имя родителя процесса: vmnetcfg.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+291;Имя родителя процесса: vsiisexelauncher.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+292;Имя родителя процесса: winword.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+293;Имя родителя процесса: wsmprovhost.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+294;Имя родителя процесса: x64.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+295;Имя родителя процесса: yandex.exe;Имя родителя процесса;text_Имя родителя процесса;TfidfVectorizer
+296;Путь родителя процесса: 1.bor;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+297;Путь родителя процесса: 2022;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+298;Путь родителя процесса: anydesk.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+299;Путь родителя процесса: appdata;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+300;Путь родителя процесса: application;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+301;Путь родителя процесса: bash.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+302;Путь родителя процесса: bin;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+303;Путь родителя процесса: cleanmgr.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+304;Путь родителя процесса: cmd.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+305;Путь родителя процесса: common7;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+306;Путь родителя процесса: community;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+307;Путь родителя процесса: desktop;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+308;Путь родителя процесса: downloads;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+309;Путь родителя процесса: explorer.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+310;Путь родителя процесса: files;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+311;Путь родителя процесса: hosts;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+312;Путь родителя процесса: ide;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+313;Путь родителя процесса: jetbrains;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+314;Путь родителя процесса: local;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+315;Путь родителя процесса: microsoft;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+316;Путь родителя процесса: mongodbcompass;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+317;Путь родителя процесса: mongodbcompass.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+318;Путь родителя процесса: net.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+319;Путь родителя процесса: none;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+320;Путь родителя процесса: office;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+321;Путь родителя процесса: office16;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+322;Путь родителя процесса: powershell.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+323;Путь родителя процесса: program;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+324;Путь родителя процесса: programs;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+325;Путь родителя процесса: python.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+326;Путь родителя процесса: rdpinit.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+327;Путь родителя процесса: regsvr32.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+328;Путь родителя процесса: servicehub;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+329;Путь родителя процесса: servicehub.testwindowstorehost.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+330;Путь родителя процесса: smirnow-a12;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+331;Путь родителя процесса: studio;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+332;Путь родителя процесса: svchost.exe;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+333;Путь родителя процесса: system32;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+334;Путь родителя процесса: syswow64;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+335;Путь родителя процесса: temp;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+336;Путь родителя процесса: users;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+337;Путь родителя процесса: usr;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+338;Путь родителя процесса: v1.0;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+339;Путь родителя процесса: visual;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+340;Путь родителя процесса: vmware;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+341;Путь родителя процесса: vv73a1;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+342;Путь родителя процесса: windows;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+343;Путь родителя процесса: windowspowershell;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+344;Путь родителя процесса: x86;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+345;Путь родителя процесса: yandex;Путь родителя процесса;text_Путь родителя процесса;TfidfVectorizer
+346;ProcessPath: 2022;ProcessPath;text_ProcessPath;TfidfVectorizer
+347;ProcessPath: appdata;ProcessPath;text_ProcessPath;TfidfVectorizer
+348;ProcessPath: bin;ProcessPath;text_ProcessPath;TfidfVectorizer
+349;ProcessPath: cmd.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+350;ProcessPath: common7;ProcessPath;text_ProcessPath;TfidfVectorizer
+351;ProcessPath: curl.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+352;ProcessPath: desktop;ProcessPath;text_ProcessPath;TfidfVectorizer
+353;ProcessPath: dismhost.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+354;ProcessPath: docker;ProcessPath;text_ProcessPath;TfidfVectorizer
+355;ProcessPath: downloads;ProcessPath;text_ProcessPath;TfidfVectorizer
+356;ProcessPath: extensions;ProcessPath;text_ProcessPath;TfidfVectorizer
+357;ProcessPath: files;ProcessPath;text_ProcessPath;TfidfVectorizer
+358;ProcessPath: icacls.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+359;ProcessPath: ide;ProcessPath;text_ProcessPath;TfidfVectorizer
+360;ProcessPath: local;ProcessPath;text_ProcessPath;TfidfVectorizer
+361;ProcessPath: microsoft;ProcessPath;text_ProcessPath;TfidfVectorizer
+362;ProcessPath: mmc.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+363;ProcessPath: msiexec.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+364;ProcessPath: net.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+365;ProcessPath: net1.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+366;ProcessPath: none;ProcessPath;text_ProcessPath;TfidfVectorizer
+367;ProcessPath: program;ProcessPath;text_ProcessPath;TfidfVectorizer
+368;ProcessPath: python.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+369;ProcessPath: reg.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+370;ProcessPath: regsvr32.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+371;ProcessPath: root;ProcessPath;text_ProcessPath;TfidfVectorizer
+372;ProcessPath: rundll32.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+373;ProcessPath: sc.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+374;ProcessPath: securityhealthhost.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+375;ProcessPath: smirnow-a12;ProcessPath;text_ProcessPath;TfidfVectorizer
+376;ProcessPath: snap;ProcessPath;text_ProcessPath;TfidfVectorizer
+377;ProcessPath: studio;ProcessPath;text_ProcessPath;TfidfVectorizer
+378;ProcessPath: system32;ProcessPath;text_ProcessPath;TfidfVectorizer
+379;ProcessPath: systemctl;ProcessPath;text_ProcessPath;TfidfVectorizer
+380;ProcessPath: syswow64;ProcessPath;text_ProcessPath;TfidfVectorizer
+381;ProcessPath: taskmgr.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+382;ProcessPath: temp;ProcessPath;text_ProcessPath;TfidfVectorizer
+383;ProcessPath: testplatform;ProcessPath;text_ProcessPath;TfidfVectorizer
+384;ProcessPath: users;ProcessPath;text_ProcessPath;TfidfVectorizer
+385;ProcessPath: usr;ProcessPath;text_ProcessPath;TfidfVectorizer
+386;ProcessPath: visual;ProcessPath;text_ProcessPath;TfidfVectorizer
+387;ProcessPath: vmware;ProcessPath;text_ProcessPath;TfidfVectorizer
+388;ProcessPath: vstest.console.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+389;ProcessPath: wbem;ProcessPath;text_ProcessPath;TfidfVectorizer
+390;ProcessPath: whoami.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+391;ProcessPath: windows;ProcessPath;text_ProcessPath;TfidfVectorizer
+392;ProcessPath: wireguard;ProcessPath;text_ProcessPath;TfidfVectorizer
+393;ProcessPath: wireguard.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+394;ProcessPath: wmic.exe;ProcessPath;text_ProcessPath;TfidfVectorizer
+395;ProcessPath: x86;ProcessPath;text_ProcessPath;TfidfVectorizer
+396;object.name: abramow_keys;object.name;text_object.name;TfidfVectorizer
+397;object.name: anisimow;object.name;text_object.name;TfidfVectorizer
+398;object.name: bash;object.name;text_object.name;TfidfVectorizer
+399;object.name: chmod;object.name;text_object.name;TfidfVectorizer
+400;object.name: cl_utility.ps1;object.name;text_object.name;TfidfVectorizer
+401;object.name: cpuusagepercentdatasource.ps1;object.name;text_object.name;TfidfVectorizer
+402;object.name: data;object.name;text_object.name;TfidfVectorizer
+403;object.name: docker;object.name;text_object.name;TfidfVectorizer
+404;object.name: domain;object.name;text_object.name;TfidfVectorizer
+405;object.name: endpoint;object.name;text_object.name;TfidfVectorizer
+406;object.name: enforcement;object.name;text_object.name;TfidfVectorizer
+407;object.name: engine;object.name;text_object.name;TfidfVectorizer
+408;object.name: gpa;object.name;text_object.name;TfidfVectorizer
+409;object.name: heur;object.name;text_object.name;TfidfVectorizer
+410;object.name: home;object.name;text_object.name;TfidfVectorizer
+411;object.name: hosts;object.name;text_object.name;TfidfVectorizer
+412;object.name: infatica;object.name;text_object.name;TfidfVectorizer
+413;object.name: kaspersky;object.name;text_object.name;TfidfVectorizer
+414;object.name: kes.21.20;object.name;text_object.name;TfidfVectorizer
+415;object.name: ldap;object.name;text_object.name;TfidfVectorizer
+416;object.name: ldap3;object.name;text_object.name;TfidfVectorizer
+417;object.name: lib;object.name;text_object.name;TfidfVectorizer
+418;object.name: localgroup;object.name;text_object.name;TfidfVectorizer
+419;object.name: malformed;object.name;text_object.name;TfidfVectorizer
+420;object.name: net;object.name;text_object.name;TfidfVectorizer
+421;object.name: net.exe;object.name;text_object.name;TfidfVectorizer
+422;object.name: nmap;object.name;text_object.name;TfidfVectorizer
+423;object.name: none;object.name;text_object.name;TfidfVectorizer
+424;object.name: novikova;object.name;text_object.name;TfidfVectorizer
+425;object.name: packet;object.name;text_object.name;TfidfVectorizer
+426;object.name: possible;object.name;text_object.name;TfidfVectorizer
+427;object.name: profile;object.name;text_object.name;TfidfVectorizer
+428;object.name: protection;object.name;text_object.name;TfidfVectorizer
+429;object.name: recon;object.name;text_object.name;TfidfVectorizer
+430;object.name: root;object.name;text_object.name;TfidfVectorizer
+431;object.name: security;object.name;text_object.name;TfidfVectorizer
+432;object.name: server;object.name;text_object.name;TfidfVectorizer
+433;object.name: service;object.name;text_object.name;TfidfVectorizer
+434;object.name: ssh;object.name;text_object.name;TfidfVectorizer
+435;object.name: ssl;object.name;text_object.name;TfidfVectorizer
+436;object.name: streaming;object.name;text_object.name;TfidfVectorizer
+437;object.name: systemctl;object.name;text_object.name;TfidfVectorizer
+438;object.name: systemd;object.name;text_object.name;TfidfVectorizer
+439;object.name: tcp;object.name;text_object.name;TfidfVectorizer
+440;object.name: urgent;object.name;text_object.name;TfidfVectorizer
+441;object.name: usr;object.name;text_object.name;TfidfVectorizer
+442;object.name: violation;object.name;text_object.name;TfidfVectorizer
+443;object.name: web;object.name;text_object.name;TfidfVectorizer
+444;object.name: zgrab;object.name;text_object.name;TfidfVectorizer
+445;object.name: копия;object.name;text_object.name;TfidfVectorizer
+446;objectValue: and;objectValue;text_objectValue;TfidfVectorizer
+447;objectValue: catch;objectValue;text_objectValue;TfidfVectorizer
+448;objectValue: cdxml;objectValue;text_objectValue;TfidfVectorizer
+449;objectValue: cimsession;objectValue;text_objectValue;TfidfVectorizer
+450;objectValue: cimsessionoption;objectValue;text_objectValue;TfidfVectorizer
+451;objectValue: computername;objectValue;text_objectValue;TfidfVectorizer
+452;objectValue: else;objectValue;text_objectValue;TfidfVectorizer
+453;objectValue: eq;objectValue;text_objectValue;TfidfVectorizer
+454;objectValue: error;objectValue;text_objectValue;TfidfVectorizer
+455;objectValue: erroraction;objectValue;text_objectValue;TfidfVectorizer
+456;objectValue: false;objectValue;text_objectValue;TfidfVectorizer
+457;objectValue: for;objectValue;text_objectValue;TfidfVectorizer
+458;objectValue: from;objectValue;text_objectValue;TfidfVectorizer
+459;objectValue: function;objectValue;text_objectValue;TfidfVectorizer
+460;objectValue: get-wmiobject;objectValue;text_objectValue;TfidfVectorizer
+461;objectValue: if;objectValue;text_objectValue;TfidfVectorizer
+462;objectValue: in;objectValue;text_objectValue;TfidfVectorizer
+463;objectValue: instancename;objectValue;text_objectValue;TfidfVectorizer
+464;objectValue: is;objectValue;text_objectValue;TfidfVectorizer
+465;objectValue: key;objectValue;text_objectValue;TfidfVectorizer
+466;objectValue: msg;objectValue;text_objectValue;TfidfVectorizer
+467;objectValue: name;objectValue;text_objectValue;TfidfVectorizer
+468;objectValue: namespace;objectValue;text_objectValue;TfidfVectorizer
+469;objectValue: ne;objectValue;text_objectValue;TfidfVectorizer
+470;objectValue: new-object;objectValue;text_objectValue;TfidfVectorizer
+471;objectValue: none;objectValue;text_objectValue;TfidfVectorizer
+472;objectValue: null;objectValue;text_objectValue;TfidfVectorizer
+473;objectValue: object;objectValue;text_objectValue;TfidfVectorizer
+474;objectValue: oinstance;objectValue;text_objectValue;TfidfVectorizer
+475;objectValue: or;objectValue;text_objectValue;TfidfVectorizer
+476;objectValue: param;objectValue;text_objectValue;TfidfVectorizer
+477;objectValue: parameter;objectValue;text_objectValue;TfidfVectorizer
+478;objectValue: parametersetname;objectValue;text_objectValue;TfidfVectorizer
+479;objectValue: path;objectValue;text_objectValue;TfidfVectorizer
+480;objectValue: query;objectValue;text_objectValue;TfidfVectorizer
+481;objectValue: return;objectValue;text_objectValue;TfidfVectorizer
+482;objectValue: returns;objectValue;text_objectValue;TfidfVectorizer
+483;objectValue: root;objectValue;text_objectValue;TfidfVectorizer
+484;objectValue: select;objectValue;text_objectValue;TfidfVectorizer
+485;objectValue: silentlycontinue;objectValue;text_objectValue;TfidfVectorizer
+486;objectValue: sinstancequery;objectValue;text_objectValue;TfidfVectorizer
+487;objectValue: snamespace;objectValue;text_objectValue;TfidfVectorizer
+488;objectValue: stargetcomputer;objectValue;text_objectValue;TfidfVectorizer
+489;objectValue: string;objectValue;text_objectValue;TfidfVectorizer
+490;objectValue: the;objectValue;text_objectValue;TfidfVectorizer
+491;objectValue: to;objectValue;text_objectValue;TfidfVectorizer
+492;objectValue: true;objectValue;text_objectValue;TfidfVectorizer
+493;objectValue: value;objectValue;text_objectValue;TfidfVectorizer
+494;objectValue: windows;objectValue;text_objectValue;TfidfVectorizer
+495;objectValue: wmi;objectValue;text_objectValue;TfidfVectorizer
+496;objectLinks: 192.168.190.190;objectLinks;text_objectLinks;TfidfVectorizer
+497;objectLinks: 192.168.190.229;objectLinks;text_objectLinks;TfidfVectorizer
+498;objectLinks: 192.168.241.249;objectLinks;text_objectLinks;TfidfVectorizer
+499;objectLinks: administrator;objectLinks;text_objectLinks;TfidfVectorizer
+500;objectLinks: ankey;objectLinks;text_objectLinks;TfidfVectorizer
+501;objectLinks: ankeyagent;objectLinks;text_objectLinks;TfidfVectorizer
+502;objectLinks: approlesbyrule;objectLinks;text_objectLinks;TfidfVectorizer
+503;objectLinks: arkhipow-e2;objectLinks;text_objectLinks;TfidfVectorizer
+504;objectLinks: av.kharkovskiy;objectLinks;text_objectLinks;TfidfVectorizer
+505;objectLinks: cat;objectLinks;text_objectLinks;TfidfVectorizer
+506;objectLinks: chizhow-f;objectLinks;text_objectLinks;TfidfVectorizer
+507;objectLinks: da;objectLinks;text_objectLinks;TfidfVectorizer
+508;objectLinks: dementew-e2;objectLinks;text_objectLinks;TfidfVectorizer
+509;objectLinks: docker;objectLinks;text_objectLinks;TfidfVectorizer
+510;objectLinks: fogel-p2;objectLinks;text_objectLinks;TfidfVectorizer
+511;objectLinks: iaivd;objectLinks;text_objectLinks;TfidfVectorizer
+512;objectLinks: kolobow-a;objectLinks;text_objectLinks;TfidfVectorizer
+513;objectLinks: krylow-m12;objectLinks;text_objectLinks;TfidfVectorizer
+514;objectLinks: lebedew-i2;objectLinks;text_objectLinks;TfidfVectorizer
+515;objectLinks: loginow-a2;objectLinks;text_objectLinks;TfidfVectorizer
+516;objectLinks: markow-d;objectLinks;text_objectLinks;TfidfVectorizer
+517;objectLinks: meshkow-a2;objectLinks;text_objectLinks;TfidfVectorizer
+518;objectLinks: mgmtlocal;objectLinks;text_objectLinks;TfidfVectorizer
+519;objectLinks: mpunixr;objectLinks;text_objectLinks;TfidfVectorizer
+520;objectLinks: msiexec.exe;objectLinks;text_objectLinks;TfidfVectorizer
+521;objectLinks: net.exe;objectLinks;text_objectLinks;TfidfVectorizer
+522;objectLinks: net1.exe;objectLinks;text_objectLinks;TfidfVectorizer
+523;objectLinks: none;objectLinks;text_objectLinks;TfidfVectorizer
+524;objectLinks: prishvin-a2;objectLinks;text_objectLinks;TfidfVectorizer
+525;objectLinks: pylkow-d12;objectLinks;text_objectLinks;TfidfVectorizer
+526;objectLinks: reg.exe;objectLinks;text_objectLinks;TfidfVectorizer
+527;objectLinks: regsvr32.exe;objectLinks;text_objectLinks;TfidfVectorizer
+528;objectLinks: root;objectLinks;text_objectLinks;TfidfVectorizer
+529;objectLinks: rundll32.exe;objectLinks;text_objectLinks;TfidfVectorizer
+530;objectLinks: sc.exe;objectLinks;text_objectLinks;TfidfVectorizer
+531;objectLinks: semenchuk-k;objectLinks;text_objectLinks;TfidfVectorizer
+532;objectLinks: shcherbakova-a;objectLinks;text_objectLinks;TfidfVectorizer
+533;objectLinks: srvcybers;objectLinks;text_objectLinks;TfidfVectorizer
+534;objectLinks: srvcybers2;objectLinks;text_objectLinks;TfidfVectorizer
+535;objectLinks: srvxdstl00;objectLinks;text_objectLinks;TfidfVectorizer
+536;objectLinks: sshd;objectLinks;text_objectLinks;TfidfVectorizer
+537;objectLinks: svcantivirus;objectLinks;text_objectLinks;TfidfVectorizer
+538;objectLinks: systemctl;objectLinks;text_objectLinks;TfidfVectorizer
+539;objectLinks: user;objectLinks;text_objectLinks;TfidfVectorizer
+540;objectLinks: vmuser;objectLinks;text_objectLinks;TfidfVectorizer
+541;objectLinks: vv.borisov;objectLinks;text_objectLinks;TfidfVectorizer
+542;objectLinks: whoami.exe;objectLinks;text_objectLinks;TfidfVectorizer
+543;objectLinks: zakharow-a2;objectLinks;text_objectLinks;TfidfVectorizer
+544;objectLinks: блокировка;objectLinks;text_objectLinks;TfidfVectorizer
+545;objectLinks: пользователей;objectLinks;text_objectLinks;TfidfVectorizer
+546;suser: administrator;suser;text_suser;TfidfVectorizer
+547;suser: ai.grishin;suser;text_suser;TfidfVectorizer
+548;suser: akimova-a2;suser;text_suser;TfidfVectorizer
+549;suser: ankey;suser;text_suser;TfidfVectorizer
+550;suser: ankeyagent;suser;text_suser;TfidfVectorizer
+551;suser: approlesbyrule;suser;text_suser;TfidfVectorizer
+552;suser: arkhipow-e2;suser;text_suser;TfidfVectorizer
+553;suser: artemew-aa;suser;text_suser;TfidfVectorizer
+554;suser: authority;suser;text_suser;TfidfVectorizer
+555;suser: av.kharkovskiy;suser;text_suser;TfidfVectorizer
+556;suser: chizhow-f;suser;text_suser;TfidfVectorizer
+557;suser: da;suser;text_suser;TfidfVectorizer
+558;suser: dementew-e2;suser;text_suser;TfidfVectorizer
+559;suser: fogel-p2;suser;text_suser;TfidfVectorizer
+560;suser: gavrilow-m2;suser;text_suser;TfidfVectorizer
+561;suser: gpa;suser;text_suser;TfidfVectorizer
+562;suser: grigoreva;suser;text_suser;TfidfVectorizer
+563;suser: iaivd;suser;text_suser;TfidfVectorizer
+564;suser: ilin-a12;suser;text_suser;TfidfVectorizer
+565;suser: is;suser;text_suser;TfidfVectorizer
+566;suser: kolesnikow-ao2;suser;text_suser;TfidfVectorizer
+567;suser: kolobow-a;suser;text_suser;TfidfVectorizer
+568;suser: kondrateva-k2;suser;text_suser;TfidfVectorizer
+569;suser: krylow-m12;suser;text_suser;TfidfVectorizer
+570;suser: lebedew-i2;suser;text_suser;TfidfVectorizer
+571;suser: loginow-a2;suser;text_suser;TfidfVectorizer
+572;suser: markow-d;suser;text_suser;TfidfVectorizer
+573;suser: medvedeva-m2;suser;text_suser;TfidfVectorizer
+574;suser: meshkow-a2;suser;text_suser;TfidfVectorizer
+575;suser: mgmtlocal;suser;text_suser;TfidfVectorizer
+576;suser: mpunixr;suser;text_suser;TfidfVectorizer
+577;suser: none;suser;text_suser;TfidfVectorizer
+578;suser: nt;suser;text_suser;TfidfVectorizer
+579;suser: panova-a2;suser;text_suser;TfidfVectorizer
+580;suser: prishvin-a2;suser;text_suser;TfidfVectorizer
+581;suser: pylkow-d12;suser;text_suser;TfidfVectorizer
+582;suser: root;suser;text_suser;TfidfVectorizer
+583;suser: rozental-e;suser;text_suser;TfidfVectorizer
+584;suser: shcherbakova-a;suser;text_suser;TfidfVectorizer
+585;suser: sitnikov-ad;suser;text_suser;TfidfVectorizer
+586;suser: srvcybers;suser;text_suser;TfidfVectorizer
+587;suser: srvcybers2;suser;text_suser;TfidfVectorizer
+588;suser: srvxdstl00;suser;text_suser;TfidfVectorizer
+589;suser: svcantivirus;suser;text_suser;TfidfVectorizer
+590;suser: user;suser;text_suser;TfidfVectorizer
+591;suser: vmuser;suser;text_suser;TfidfVectorizer
+592;suser: vv.borisov;suser;text_suser;TfidfVectorizer
+593;suser: блокировка;suser;text_suser;TfidfVectorizer
+594;suser: пользователей;suser;text_suser;TfidfVectorizer
+595;suser: уволенных;suser;text_suser;TfidfVectorizer
+596;duser: ai.grishin;duser;text_duser;TfidfVectorizer
+597;duser: ankeyagent;duser;text_duser;TfidfVectorizer
+598;duser: antonow-s;duser;text_duser;TfidfVectorizer
+599;duser: arkhipow-e2;duser;text_duser;TfidfVectorizer
+600;duser: astra;duser;text_duser;TfidfVectorizer
+601;duser: authority;duser;text_duser;TfidfVectorizer
+602;duser: av.kharkovskiy;duser;text_duser;TfidfVectorizer
+603;duser: avdeew-da3;duser;text_duser;TfidfVectorizer
+604;duser: blinow-a12;duser;text_duser;TfidfVectorizer
+605;duser: blinow-a12.iaivd.ru;duser;text_duser;TfidfVectorizer
+606;duser: borisow-d12;duser;text_duser;TfidfVectorizer
+607;duser: chizhow-f;duser;text_duser;TfidfVectorizer
+608;duser: da;duser;text_duser;TfidfVectorizer
+609;duser: fogel-p2;duser;text_duser;TfidfVectorizer
+610;duser: iaivd;duser;text_duser;TfidfVectorizer
+611;duser: iaivd.lan;duser;text_duser;TfidfVectorizer
+612;duser: kolobow-a;duser;text_duser;TfidfVectorizer
+613;duser: kondrateva-k2;duser;text_duser;TfidfVectorizer
+614;duser: krylow-m12;duser;text_duser;TfidfVectorizer
+615;duser: lebedew-i2;duser;text_duser;TfidfVectorizer
+616;duser: loginow-a2;duser;text_duser;TfidfVectorizer
+617;duser: makarow-a2;duser;text_duser;TfidfVectorizer
+618;duser: markow-d;duser;text_duser;TfidfVectorizer
+619;duser: martynow-d2;duser;text_duser;TfidfVectorizer
+620;duser: meshkow-a2;duser;text_duser;TfidfVectorizer
+621;duser: mgmtlocal;duser;text_duser;TfidfVectorizer
+622;duser: morozova-m;duser;text_duser;TfidfVectorizer
+623;duser: none;duser;text_duser;TfidfVectorizer
+624;duser: nt;duser;text_duser;TfidfVectorizer
+625;duser: ovchinnikow-v2;duser;text_duser;TfidfVectorizer
+626;duser: panova-a2;duser;text_duser;TfidfVectorizer
+627;duser: pogorelow-m2;duser;text_duser;TfidfVectorizer
+628;duser: prishvin-a2;duser;text_duser;TfidfVectorizer
+629;duser: pylkow-d12;duser;text_duser;TfidfVectorizer
+630;duser: rozental-e12;duser;text_duser;TfidfVectorizer
+631;duser: semenchuk-k;duser;text_duser;TfidfVectorizer
+632;duser: shcherbakova-a;duser;text_duser;TfidfVectorizer
+633;duser: sitnikov-a;duser;text_duser;TfidfVectorizer
+634;duser: skatow-a;duser;text_duser;TfidfVectorizer
+635;duser: srvcybers;duser;text_duser;TfidfVectorizer
+636;duser: srvcybers2;duser;text_duser;TfidfVectorizer
+637;duser: srvxdstl00;duser;text_duser;TfidfVectorizer
+638;duser: steklow-a;duser;text_duser;TfidfVectorizer
+639;duser: svcantivirus;duser;text_duser;TfidfVectorizer
+640;duser: user;duser;text_duser;TfidfVectorizer
+641;duser: vishnevskiy-a;duser;text_duser;TfidfVectorizer
+642;duser: vmuser;duser;text_duser;TfidfVectorizer
+643;duser: vv.borisov;duser;text_duser;TfidfVectorizer
+644;duser: zakharow-a2;duser;text_duser;TfidfVectorizer
+645;duser: система;duser;text_duser;TfidfVectorizer
+646;Алерт: ad;Алерт;text_Алерт;TfidfVectorizer
+647;Алерт: administrator;Алерт;text_Алерт;TfidfVectorizer
+648;Алерт: attack;Алерт;text_Алерт;TfidfVectorizer
+649;Алерт: attempt;Алерт;text_Алерт;TfidfVectorizer
+650;Алерт: gain;Алерт;text_Алерт;TfidfVectorizer
+651;Алерт: http;Алерт;text_Алерт;TfidfVectorizer
+652;Алерт: information;Алерт;text_Алерт;TfidfVectorizer
+653;Алерт: kaspersky;Алерт;text_Алерт;TfidfVectorizer
+654;Алерт: leak;Алерт;text_Алерт;TfidfVectorizer
+655;Алерт: none;Алерт;text_Алерт;TfidfVectorizer
+656;Алерт: possible;Алерт;text_Алерт;TfidfVectorizer
+657;Алерт: powershell;Алерт;text_Алерт;TfidfVectorizer
+658;Алерт: privileges;Алерт;text_Алерт;TfidfVectorizer
+659;Алерт: ptsecurity;Алерт;text_Алерт;TfidfVectorizer
+660;Алерт: s-1-5-18;Алерт;text_Алерт;TfidfVectorizer
+661;Алерт: scan;Алерт;text_Алерт;TfidfVectorizer
+662;Алерт: security_for_windows_servers;Алерт;text_Алерт;TfidfVectorizer
+663;Алерт: sysmon;Алерт;text_Алерт;TfidfVectorizer
+664;Алерт: to;Алерт;text_Алерт;TfidfVectorizer
+665;Алерт: windows;Алерт;text_Алерт;TfidfVectorizer
+666;Алерт: атак;Алерт;text_Алерт;TfidfVectorizer
+667;Алерт: блока;Алерт;text_Алерт;TfidfVectorizer
+668;Алерт: выполнена;Алерт;text_Алерт;TfidfVectorizer
+669;Алерт: выполнение;Алерт;text_Алерт;TfidfVectorizer
+670;Алерт: для;Алерт;text_Алерт;TfidfVectorizer
+671;Алерт: запуска;Алерт;text_Алерт;TfidfVectorizer
+672;Алерт: использовал;Алерт;text_Алерт;TfidfVectorizer
+673;Алерт: использованием;Алерт;text_Алерт;TfidfVectorizer
+674;Алерт: истекла;Алерт;text_Алерт;TfidfVectorizer
+675;Алерт: источник;Алерт;text_Алерт;TfidfVectorizer
+676;Алерт: класса;Алерт;text_Алерт;TfidfVectorizer
+677;Алерт: лицензия;Алерт;text_Алерт;TfidfVectorizer
+678;Алерт: на;Алерт;text_Алерт;TfidfVectorizer
+679;Алерт: обнаружена;Алерт;text_Алерт;TfidfVectorizer
+680;Алерт: обнаружения;Алерт;text_Алерт;TfidfVectorizer
+681;Алерт: пользователем;Алерт;text_Алерт;TfidfVectorizer
+682;Алерт: пользователь;Алерт;text_Алерт;TfidfVectorizer
+683;Алерт: пользователя;Алерт;text_Алерт;TfidfVectorizer
+684;Алерт: правила;Алерт;text_Алерт;TfidfVectorizer
+685;Алерт: произведено;Алерт;text_Алерт;TfidfVectorizer
+686;Алерт: процесса;Алерт;text_Алерт;TfidfVectorizer
+687;Алерт: системе;Алерт;text_Алерт;TfidfVectorizer
+688;Алерт: системы;Алерт;text_Алерт;TfidfVectorizer
+689;Алерт: сработка;Алерт;text_Алерт;TfidfVectorizer
+690;Алерт: сценария;Алерт;text_Алерт;TfidfVectorizer
+691;Алерт: токен;Алерт;text_Алерт;TfidfVectorizer
+692;Алерт: узел;Алерт;text_Алерт;TfidfVectorizer
+693;Алерт: утилиты;Алерт;text_Алерт;TfidfVectorizer
+694;Алерт: хосте;Алерт;text_Алерт;TfidfVectorizer
+695;Алерт: цель;Алерт;text_Алерт;TfidfVectorizer
+696;Наименование: GL_AUTH_S13_Password_Spraying;Наименование;cat_Наименование;OneHotEncoder
+697;Наименование: GL_HV_VM_S07_Multiple_VM_Deleting;Наименование;cat_Наименование;OneHotEncoder
+698;Наименование: GL_IDS_S02_High_Number_Of_Attacks;Наименование;cat_Наименование;OneHotEncoder
+699;Наименование: GL_IDS_S04_IDS_Has_Detected_Various_Attacks_On_1_Host;Наименование;cat_Наименование;OneHotEncoder
+700;Наименование: GL_IDS_S05_IDS_Has_Detected_Various_Attacks_From_1_Source_To_Different_Destinations;Наименование;cat_Наименование;OneHotEncoder
+701;Наименование: GL_IDS_S06_IDS_Has_Detected_Various_Attacks_From_Different_Sources_On_1_Host;Наименование;cat_Наименование;OneHotEncoder
+702;Наименование: GL_LIC_S02_License_Has_Expired;Наименование;cat_Наименование;OneHotEncoder
+703;Наименование: GL_OS_LIN_SUS_S06_Executed_Tool_For_Download_Files;Наименование;cat_Наименование;OneHotEncoder
+704;Наименование: GL_UM_S09_Rights_Revocation;Наименование;cat_Наименование;OneHotEncoder
+705;Наименование: GL_UM_S10_Group_Revocation;Наименование;cat_Наименование;OneHotEncoder
+706;Наименование: GSOC_Kaspersky_Endpoint_Security_stopped;Наименование;cat_Наименование;OneHotEncoder
+707;Наименование: GSOC_Possible_Cobalt_Strike_usage;Наименование;cat_Наименование;OneHotEncoder
+708;Наименование: GSOC_Proc_Creation_Lolbin_Usage;Наименование;cat_Наименование;OneHotEncoder
+709;Наименование: GSOC_Processes_Memory_Dump_Activity;Наименование;cat_Наименование;OneHotEncoder
+710;Наименование: GSOC_Suspicious_File_Download_From_File_Sharing_Websites;Наименование;cat_Наименование;OneHotEncoder
+711;Наименование: GSOC_Suspicious_WGET_command;Наименование;cat_Наименование;OneHotEncoder
+712;Наименование: GSOC_Suspicious_using_hacktools;Наименование;cat_Наименование;OneHotEncoder
+713;Наименование: GSOC_Suspicious_using_scan_tools;Наименование;cat_Наименование;OneHotEncoder
+714;Наименование: GSOC_TaskScheduler_Execution_From_Suspicious_Or_Unusual_Location;Наименование;cat_Наименование;OneHotEncoder
+715;Наименование: GSOC_WinAPI_Library_Calls_Via_PowerShell_Scripts;Наименование;cat_Наименование;OneHotEncoder
+716;Наименование: GSOC_Windows_Defender_Disable;Наименование;cat_Наименование;OneHotEncoder
+717;Наименование: GSOC_bruteforce_login_SOC;Наименование;cat_Наименование;OneHotEncoder
+718;Наименование: GSOC_unusual_user_login;Наименование;cat_Наименование;OneHotEncoder
+719;Наименование: MTE_T1012_Query_Registry;Наименование;cat_Наименование;OneHotEncoder
+720;Наименование: MTE_T1018_Remote_System_Discovery;Наименование;cat_Наименование;OneHotEncoder
+721;Наименование: MTE_T1033_System_Owner_User_Discovery;Наименование;cat_Наименование;OneHotEncoder
+722;Наименование: MTE_T1036.005_Masquerading.Match_Legitimate_Name_or_Location;Наименование;cat_Наименование;OneHotEncoder
+723;Наименование: MTE_T1047_Windows_Management_Instrumentation;Наименование;cat_Наименование;OneHotEncoder
+724;Наименование: MTE_T1053.005_Scheduled_Task_Job.Scheduled_Task;Наименование;cat_Наименование;OneHotEncoder
+725;Наименование: MTE_T1053.006_Scheduled_Task_Job.Systemd_Timers;Наименование;cat_Наименование;OneHotEncoder
+726;Наименование: MTE_T1068_Exploitation_for_Privilege_Escalation;Наименование;cat_Наименование;OneHotEncoder
+727;Наименование: MTE_T1069.001_Permission_Groups_Discovery.Local_Groups;Наименование;cat_Наименование;OneHotEncoder
+728;Наименование: MTE_T1069.002_Permission_Groups_Discovery.Domain_Groups;Наименование;cat_Наименование;OneHotEncoder
+729;Наименование: MTE_T1070.001_Indicator_Removal.Clear_Windows_Event_Logs;Наименование;cat_Наименование;OneHotEncoder
+730;Наименование: MTE_T1071.001_Application_Layer_Protocol.Web_Protocols;Наименование;cat_Наименование;OneHotEncoder
+731;Наименование: MTE_T1087.002_Account_Discovery.Domain_Account;Наименование;cat_Наименование;OneHotEncoder
+732;Наименование: MTE_T1095_Non_Application_Layer_Protocol;Наименование;cat_Наименование;OneHotEncoder
+733;Наименование: MTE_T1098.004_Account_Manipulation.SSH_Authorized_Keys;Наименование;cat_Наименование;OneHotEncoder
+734;Наименование: MTE_T1112_Modify_Registry;Наименование;cat_Наименование;OneHotEncoder
+735;Наименование: MTE_T1114.002_Email_Collection.Remote_Email_Collection;Наименование;cat_Наименование;OneHotEncoder
+736;Наименование: MTE_T1132.001_Data_Encoding.Standard_Encoding;Наименование;cat_Наименование;OneHotEncoder
+737;Наименование: MTE_T1134_Access_Token_Manipulation;Наименование;cat_Наименование;OneHotEncoder
+738;Наименование: MTE_T1135_Network_Share_Discovery;Наименование;cat_Наименование;OneHotEncoder
+739;Наименование: MTE_T1137.001_Office_Application_Startup.Office_Template_Macros;Наименование;cat_Наименование;OneHotEncoder
+740;Наименование: MTE_T1140_Deobfuscate_Decode_Files_or_Information;Наименование;cat_Наименование;OneHotEncoder
+741;Наименование: MTE_T1218.001_System_Binary_Proxy_Execution.Compiled_HTML_File;Наименование;cat_Наименование;OneHotEncoder
+742;Наименование: MTE_T1218.002_System_Binary_Proxy_Execution.Control_Panel;Наименование;cat_Наименование;OneHotEncoder
+743;Наименование: MTE_T1218.007_System_Binary_Proxy_Execution.Msiexec;Наименование;cat_Наименование;OneHotEncoder
+744;Наименование: MTE_T1218.010_System_Binary_Proxy_Execution.Regsvr32;Наименование;cat_Наименование;OneHotEncoder
+745;Наименование: MTE_T1218.011_System_Binary_Proxy_Execution.Rundll32;Наименование;cat_Наименование;OneHotEncoder
+746;Наименование: MTE_T1219_Remote_Access_Software;Наименование;cat_Наименование;OneHotEncoder
+747;Наименование: MTE_T1221_Template_Injection;Наименование;cat_Наименование;OneHotEncoder
+748;Наименование: MTE_T1222.002_File_and_Directory_Permissions_Modification.Linux_and_Mac_File_and_Directory_Permissions_Modification;Наименование;cat_Наименование;OneHotEncoder
+749;Наименование: MTE_T1485_Data_Destruction;Наименование;cat_Наименование;OneHotEncoder
+750;Наименование: MTE_T1489_Service_Stop;Наименование;cat_Наименование;OneHotEncoder
+751;Наименование: MTE_T1505.003_Server_Software_Component.Web_Shell;Наименование;cat_Наименование;OneHotEncoder
+752;Наименование: MTE_T1543.003_Create_Or_Modify_System_Process.Windows_Service;Наименование;cat_Наименование;OneHotEncoder
+753;Наименование: MTE_T1546.004_Event_Triggered_Execution.Unix_Shell_Configuration_Modification;Наименование;cat_Наименование;OneHotEncoder
+754;Наименование: MTE_T1546.015_Reg_Event_Triggered_Execution.Component_Object_Model_Hijacking;Наименование;cat_Наименование;OneHotEncoder
+755;Наименование: MTE_T1547.001_Reg_Boot_Or_Logon_Autostart_Execution.Registry_Run_Keys_Startup_Folder;Наименование;cat_Наименование;OneHotEncoder
+756;Наименование: MTE_T1562.004_Impair_Defenses.Disable_or_Modify_System_Firewall;Наименование;cat_Наименование;OneHotEncoder
+757;Наименование: MTE_T1564.001_Hide_Artifacts.Hidden_Files_and_Directories;Наименование;cat_Наименование;OneHotEncoder
+758;Наименование: MTE_T1564.003_Hide_Artifacts.Hidden_Window;Наименование;cat_Наименование;OneHotEncoder
+759;Наименование: MTE_T1569.002_System_Services.Service_Execution;Наименование;cat_Наименование;OneHotEncoder
+760;Наименование: MTE_T1574.010_Services_File_Permissions_Weakness;Наименование;cat_Наименование;OneHotEncoder
+761;Наименование: MTE_T1588.002_Obtain_Capabilities.Tool;Наименование;cat_Наименование;OneHotEncoder
+762;Наименование: MTE_T1609_Container_Administration_Command;Наименование;cat_Наименование;OneHotEncoder
+763;Наименование: MTE_T1613_Container_and_Resource_Discovery;Наименование;cat_Наименование;OneHotEncoder
+764;Наименование: MTE_T1615_Group_Policy_Discovery;Наименование;cat_Наименование;OneHotEncoder
+765;Наименование: Multiple_Groups_Enum;Наименование;cat_Наименование;OneHotEncoder
+766;Наименование: Nad_Attack_Active_Directory;Наименование;cat_Наименование;OneHotEncoder
+767;Наименование: Nad_Possible_Attack_Detected;Наименование;cat_Наименование;OneHotEncoder
+768;Наименование: Nad_Possible_Dangerous_Tools_Usage;Наименование;cat_Наименование;OneHotEncoder
+769;Наименование: Nad_Possible_Policy_Exploitation;Наименование;cat_Наименование;OneHotEncoder
+770;Наименование: Nad_Possible_Scan_Activity;Наименование;cat_Наименование;OneHotEncoder
+771;Наименование: Nad_Possible_Shell_Detected;Наименование;cat_Наименование;OneHotEncoder
+772;Наименование: Nad_Suspicious_Activity;Наименование;cat_Наименование;OneHotEncoder
+773;Наименование: SYS_NG_MON_S01_Source_Monitoring_Alert;Наименование;cat_Наименование;OneHotEncoder
+774;Наименование: TTS_10.1_Malware_Found_And_Not_Deleted;Наименование;cat_Наименование;OneHotEncoder
+775;Наименование: TTS_11_Malware_Found_On_Multiple_Hosts;Наименование;cat_Наименование;OneHotEncoder
+776;Наименование: TTS_12_Exploit_Usage_Attempt;Наименование;cat_Наименование;OneHotEncoder
+777;Наименование: TTS_24_Security_Tool_Shutdown;Наименование;cat_Наименование;OneHotEncoder
+778;Наименование: TTS_33_Distributed_Bruteforce_Attempt;Наименование;cat_Наименование;OneHotEncoder
+779;Наименование: TTS_34_Clean_Logs;Наименование;cat_Наименование;OneHotEncoder
+780;Наименование: rare;Наименование;cat_Наименование;OneHotEncoder
+781;categoryMain: ;categoryMain;cat_categoryMain;OneHotEncoder
+782;"categoryMain:  ; Alert";categoryMain;cat_categoryMain;OneHotEncoder
+783;categoryMain: Alert;categoryMain;cat_categoryMain;OneHotEncoder
+784;"categoryMain: Alert ; ";categoryMain;cat_categoryMain;OneHotEncoder
+785;"categoryMain: Alert ; Suspicious";categoryMain;cat_categoryMain;OneHotEncoder
+786;"categoryMain: Alert ; Warning";categoryMain;cat_categoryMain;OneHotEncoder
+787;categoryMain: AmneziaWG Protocol connection;categoryMain;cat_categoryMain;OneHotEncoder
+788;categoryMain: Attack;categoryMain;cat_categoryMain;OneHotEncoder
+789;categoryMain: Brute Ratel HTTP activity;categoryMain;cat_categoryMain;OneHotEncoder
+790;"categoryMain: Compliance ; Error";categoryMain;cat_categoryMain;OneHotEncoder
+791;categoryMain: Domain trusts enumeration. LSARPC EnumTrustDom Req;categoryMain;cat_categoryMain;OneHotEncoder
+792;categoryMain: ENUM information about domain users via SAMR protocol. SAMR QueryUserInfo Req;categoryMain;cat_categoryMain;OneHotEncoder
+793;categoryMain: Hostile;categoryMain;cat_categoryMain;OneHotEncoder
+794;"categoryMain: Hostile ; Suspicious";categoryMain;cat_categoryMain;OneHotEncoder
+795;categoryMain: Infatica;categoryMain;cat_categoryMain;OneHotEncoder
+796;categoryMain: Linux IFCONFIG tool output;categoryMain;cat_categoryMain;OneHotEncoder
+797;categoryMain: Possible Directory Traversal in URI;categoryMain;cat_categoryMain;OneHotEncoder
+798;categoryMain: Possible Realtek Jungle SDK RCE (CVE-2021-35394);categoryMain;cat_categoryMain;OneHotEncoder
+799;categoryMain: Recon;categoryMain;cat_categoryMain;OneHotEncoder
+800;categoryMain: Suspicious;categoryMain;cat_categoryMain;OneHotEncoder
+801;"categoryMain: Suspicious ; Alert";categoryMain;cat_categoryMain;OneHotEncoder
+802;"categoryMain: Suspicious ; Hostile";categoryMain;cat_categoryMain;OneHotEncoder
+803;categoryMain: UDP Custom scan;categoryMain;cat_categoryMain;OneHotEncoder
+804;categoryMain: Warning;categoryMain;cat_categoryMain;OneHotEncoder
+805;"categoryMain: Warning ; Alert";categoryMain;cat_categoryMain;OneHotEncoder
+806;categoryMain: ldap3 python lib activity. Possible hacktools;categoryMain;cat_categoryMain;OneHotEncoder
+807;categoryMain: rare;categoryMain;cat_categoryMain;OneHotEncoder
+808;categoryMain: None;categoryMain;cat_categoryMain;OneHotEncoder
+809;categoryHigh: ;categoryHigh;cat_categoryHigh;OneHotEncoder
+810;"categoryHigh:  ; System Monitoring";categoryHigh;cat_categoryHigh;OneHotEncoder
+811;categoryHigh: Asset Management;categoryHigh;cat_categoryHigh;OneHotEncoder
+812;"categoryHigh: Asset Management ; Data Loss";categoryHigh;cat_categoryHigh;OneHotEncoder
+813;categoryHigh: Attack;categoryHigh;cat_categoryHigh;OneHotEncoder
+814;"categoryHigh: Attack ; Authentication";categoryHigh;cat_categoryHigh;OneHotEncoder
+815;categoryHigh: Authentication;categoryHigh;cat_categoryHigh;OneHotEncoder
+816;"categoryHigh: Authentication ; Attack";categoryHigh;cat_categoryHigh;OneHotEncoder
+817;categoryHigh: Data Loss;categoryHigh;cat_categoryHigh;OneHotEncoder
+818;"categoryHigh: Data Loss ; ";categoryHigh;cat_categoryHigh;OneHotEncoder
+819;categoryHigh: Data Modification;categoryHigh;cat_categoryHigh;OneHotEncoder
+820;"categoryHigh: Data Modification ; ";categoryHigh;cat_categoryHigh;OneHotEncoder
+821;"categoryHigh: Information Access Control ; Network Interaction";categoryHigh;cat_categoryHigh;OneHotEncoder
+822;categoryHigh: License;categoryHigh;cat_categoryHigh;OneHotEncoder
+823;categoryHigh: Miscellaneous;categoryHigh;cat_categoryHigh;OneHotEncoder
+824;"categoryHigh: Network Accounting ; Network Interaction";categoryHigh;cat_categoryHigh;OneHotEncoder
+825;categoryHigh: Network Anomaly;categoryHigh;cat_categoryHigh;OneHotEncoder
+826;categoryHigh: Network Interaction;categoryHigh;cat_categoryHigh;OneHotEncoder
+827;"categoryHigh: Network Interaction ; Network Accounting";categoryHigh;cat_categoryHigh;OneHotEncoder
+828;"categoryHigh: Network Interaction ; System Monitoring";categoryHigh;cat_categoryHigh;OneHotEncoder
+829;categoryHigh: Operating System Management;categoryHigh;cat_categoryHigh;OneHotEncoder
+830;"categoryHigh: Operating System Management ; User Accounting";categoryHigh;cat_categoryHigh;OneHotEncoder
+831;categoryHigh: Recon;categoryHigh;cat_categoryHigh;OneHotEncoder
+832;"categoryHigh: Recon ; System Monitoring";categoryHigh;cat_categoryHigh;OneHotEncoder
+833;"categoryHigh: Rights Management ; ";categoryHigh;cat_categoryHigh;OneHotEncoder
+834;"categoryHigh: Rights Management ; System Monitoring";categoryHigh;cat_categoryHigh;OneHotEncoder
+835;categoryHigh: System Configuration Management;categoryHigh;cat_categoryHigh;OneHotEncoder
+836;"categoryHigh: System Configuration Management ; System Monitoring";categoryHigh;cat_categoryHigh;OneHotEncoder
+837;"categoryHigh: System Configuration Management ; User Accounting";categoryHigh;cat_categoryHigh;OneHotEncoder
+838;categoryHigh: System Monitoring;categoryHigh;cat_categoryHigh;OneHotEncoder
+839;"categoryHigh: System Monitoring ; ";categoryHigh;cat_categoryHigh;OneHotEncoder
+840;"categoryHigh: System Monitoring ; Network Interaction";categoryHigh;cat_categoryHigh;OneHotEncoder
+841;"categoryHigh: System Monitoring ; Recon";categoryHigh;cat_categoryHigh;OneHotEncoder
+842;"categoryHigh: System Monitoring ; Rights Management";categoryHigh;cat_categoryHigh;OneHotEncoder
+843;"categoryHigh: System Monitoring ; System Configuration Management";categoryHigh;cat_categoryHigh;OneHotEncoder
+844;"categoryHigh: System Monitoring ; User Accounting";categoryHigh;cat_categoryHigh;OneHotEncoder
+845;categoryHigh: User Accounting;categoryHigh;cat_categoryHigh;OneHotEncoder
+846;"categoryHigh: User Accounting ; Operating System Management";categoryHigh;cat_categoryHigh;OneHotEncoder
+847;"categoryHigh: User Accounting ; Recon";categoryHigh;cat_categoryHigh;OneHotEncoder
+848;"categoryHigh: User Accounting ; System Configuration Management";categoryHigh;cat_categoryHigh;OneHotEncoder
+849;"categoryHigh: User Accounting ; System Monitoring";categoryHigh;cat_categoryHigh;OneHotEncoder
+850;categoryHigh: rare;categoryHigh;cat_categoryHigh;OneHotEncoder
+851;categoryHigh: None;categoryHigh;cat_categoryHigh;OneHotEncoder
+852;categoryLow: ;categoryLow;cat_categoryLow;OneHotEncoder
+853;"categoryLow:  ; Deliberate";categoryLow;cat_categoryLow;OneHotEncoder
+854;"categoryLow:  ; DoS";categoryLow;cat_categoryLow;OneHotEncoder
+855;"categoryLow:  ; Notification";categoryLow;cat_categoryLow;OneHotEncoder
+856;"categoryLow:  ; Potential Attack";categoryLow;cat_categoryLow;OneHotEncoder
+857;"categoryLow:  ; Processes";categoryLow;cat_categoryLow;OneHotEncoder
+858;"categoryLow:  ; Role Assignment ; Role Revocation";categoryLow;cat_categoryLow;OneHotEncoder
+859;"categoryLow:  ; Vulnerability Exploitation";categoryLow;cat_categoryLow;OneHotEncoder
+860;categoryLow: AV Policy Violation;categoryLow;cat_categoryLow;OneHotEncoder
+861;"categoryLow: Application Object Modification ; Notification";categoryLow;cat_categoryLow;OneHotEncoder
+862;"categoryLow: Bruteforce ; Remote";categoryLow;cat_categoryLow;OneHotEncoder
+863;categoryLow: By User;categoryLow;cat_categoryLow;OneHotEncoder
+864;"categoryLow: By User ; ";categoryLow;cat_categoryLow;OneHotEncoder
+865;categoryLow: Command Execution;categoryLow;cat_categoryLow;OneHotEncoder
+866;"categoryLow: Command Execution ; Detection";categoryLow;cat_categoryLow;OneHotEncoder
+867;"categoryLow: Command Execution ; Enumeration";categoryLow;cat_categoryLow;OneHotEncoder
+868;"categoryLow: Command Execution ; OS Service Modification";categoryLow;cat_categoryLow;OneHotEncoder
+869;"categoryLow: Command Execution ; Processes";categoryLow;cat_categoryLow;OneHotEncoder
+870;categoryLow: Deliberate;categoryLow;cat_categoryLow;OneHotEncoder
+871;"categoryLow: Deliberate ; ";categoryLow;cat_categoryLow;OneHotEncoder
+872;categoryLow: Detection;categoryLow;cat_categoryLow;OneHotEncoder
+873;"categoryLow: Detection ; Command Execution";categoryLow;cat_categoryLow;OneHotEncoder
+874;categoryLow: Enumeration;categoryLow;cat_categoryLow;OneHotEncoder
+875;"categoryLow: Enumeration ; Notification";categoryLow;cat_categoryLow;OneHotEncoder
+876;"categoryLow: Enumeration ; Processes";categoryLow;cat_categoryLow;OneHotEncoder
+877;categoryLow: Expiration;categoryLow;cat_categoryLow;OneHotEncoder
+878;"categoryLow: Firewall Rules Usage ; Remote Management";categoryLow;cat_categoryLow;OneHotEncoder
+879;"categoryLow: Host ; Remote";categoryLow;cat_categoryLow;OneHotEncoder
+880;categoryLow: Host Data Collection;categoryLow;cat_categoryLow;OneHotEncoder
+881;"categoryLow: Notification ; ";categoryLow;cat_categoryLow;OneHotEncoder
+882;"categoryLow: Notification ; Application Object Modification";categoryLow;cat_categoryLow;OneHotEncoder
+883;categoryLow: OS Service Modification;categoryLow;cat_categoryLow;OneHotEncoder
+884;"categoryLow: OS Service Modification ; Command Execution";categoryLow;cat_categoryLow;OneHotEncoder
+885;"categoryLow: OS Service Modification ; Processes";categoryLow;cat_categoryLow;OneHotEncoder
+886;"categoryLow: OS Service Stoppage ; Processes";categoryLow;cat_categoryLow;OneHotEncoder
+887;categoryLow: OS Settings Modification;categoryLow;cat_categoryLow;OneHotEncoder
+888;"categoryLow: Object Access ; ";categoryLow;cat_categoryLow;OneHotEncoder
+889;"categoryLow: Object Rights Modification ; Processes";categoryLow;cat_categoryLow;OneHotEncoder
+890;categoryLow: Potential Attack;categoryLow;cat_categoryLow;OneHotEncoder
+891;"categoryLow: Potential Attack ; ";categoryLow;cat_categoryLow;OneHotEncoder
+892;categoryLow: Privilege Escalation;categoryLow;cat_categoryLow;OneHotEncoder
+893;categoryLow: Processes;categoryLow;cat_categoryLow;OneHotEncoder
+894;"categoryLow: Processes ; ";categoryLow;cat_categoryLow;OneHotEncoder
+895;"categoryLow: Processes ; Command Execution";categoryLow;cat_categoryLow;OneHotEncoder
+896;"categoryLow: Processes ; Enumeration";categoryLow;cat_categoryLow;OneHotEncoder
+897;"categoryLow: Processes ; OS Service Modification";categoryLow;cat_categoryLow;OneHotEncoder
+898;"categoryLow: Processes ; OS Service Stoppage";categoryLow;cat_categoryLow;OneHotEncoder
+899;"categoryLow: Processes ; Object Rights Modification";categoryLow;cat_categoryLow;OneHotEncoder
+900;"categoryLow: Processes ; Security Settings Modification";categoryLow;cat_categoryLow;OneHotEncoder
+901;"categoryLow: Remote ; Bruteforce";categoryLow;cat_categoryLow;OneHotEncoder
+902;"categoryLow: Remote ; Host";categoryLow;cat_categoryLow;OneHotEncoder
+903;"categoryLow: Remote Management ; Firewall Rules Usage";categoryLow;cat_categoryLow;OneHotEncoder
+904;"categoryLow: Rights Revocation ; ";categoryLow;cat_categoryLow;OneHotEncoder
+905;"categoryLow: Security Settings Modification ; Processes";categoryLow;cat_categoryLow;OneHotEncoder
+906;categoryLow: System State;categoryLow;cat_categoryLow;OneHotEncoder
+907;"categoryLow: Virtual Host Deletion ; Deliberate";categoryLow;cat_categoryLow;OneHotEncoder
+908;categoryLow: Vulnerability Exploitation;categoryLow;cat_categoryLow;OneHotEncoder
+909;"categoryLow: Vulnerability Exploitation ; ";categoryLow;cat_categoryLow;OneHotEncoder
+910;categoryLow: nad_anomaly;categoryLow;cat_categoryLow;OneHotEncoder
+911;categoryLow: nad_attack;categoryLow;cat_categoryLow;OneHotEncoder
+912;categoryLow: nad_attack ad;categoryLow;cat_categoryLow;OneHotEncoder
+913;categoryLow: nad_policy;categoryLow;cat_categoryLow;OneHotEncoder
+914;categoryLow: nad_proxy;categoryLow;cat_categoryLow;OneHotEncoder
+915;categoryLow: nad_shell;categoryLow;cat_categoryLow;OneHotEncoder
+916;categoryLow: nad_tools;categoryLow;cat_categoryLow;OneHotEncoder
+917;categoryLow: rare;categoryLow;cat_categoryLow;OneHotEncoder
+918;categoryLow: None;categoryLow;cat_categoryLow;OneHotEncoder
+919;Пиктограмма IRP: Авторизация и аутентификация;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+920;Пиктограмма IRP: Атака на инфраструтуру;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+921;Пиктограмма IRP: Вредоносное ПО;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+922;Пиктограмма IRP: Инцидент;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+923;Пиктограмма IRP: Нарушение работоспособности;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+924;Пиктограмма IRP: Подозрительная активность;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+925;Пиктограмма IRP: Приложения и сайты;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+926;Пиктограмма IRP: Сетевая безопасность;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+927;Пиктограмма IRP: Управление УЗ;Пиктограмма IRP;cat_Пиктограмма IRP;OneHotEncoder
+928;Критичность: rare;Критичность;cat_Критичность;OneHotEncoder
+929;Критичность: Высокая;Критичность;cat_Критичность;OneHotEncoder
+930;Критичность: Низкая;Критичность;cat_Критичность;OneHotEncoder
+931;Критичность: Средняя;Критичность;cat_Критичность;OneHotEncoder
+932;Критичность инцидента в источнике: High;Критичность инцидента в источнике;cat_Критичность инцидента в источнике;OneHotEncoder
+933;Критичность инцидента в источнике: Low;Критичность инцидента в источнике;cat_Критичность инцидента в источнике;OneHotEncoder
+934;Критичность инцидента в источнике: Medium;Критичность инцидента в источнике;cat_Критичность инцидента в источнике;OneHotEncoder
+935;Источник инцидента: Ankey SIEM NG;Источник инцидента;cat_Источник инцидента;OneHotEncoder
+936;Вендор из сием: Kaspersky;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+937;Вендор из сием: Microsoft;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+938;Вендор из сием: Unix;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+939;Вендор из сием: Vmware;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+940;Вендор из сием: checkpoint;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+941;Вендор из сием: positive_technologies;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+942;Вендор из сием: rare;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+943;Вендор из сием: None;Вендор из сием;cat_Вендор из сием;OneHotEncoder
+944;Конвейер SIEM: DataLearn;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+945;Конвейер SIEM: EDR;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+946;Конвейер SIEM: Helix;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+947;Конвейер SIEM: cyberpoligon-conv1.blinow-a12.iaivd.ru;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+948;Конвейер SIEM: srv-conv02.blinow-a12.iaivd.ru;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+949;Конвейер SIEM: srv-conv1.blinow-a12.iaivd.ru;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+950;Конвейер SIEM: srv-main.blinow-a12.iaivd.ru;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+951;"Конвейер SIEM: ООО ""ИАиВД""";Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+952;Конвейер SIEM: None;Конвейер SIEM;cat_Конвейер SIEM;OneHotEncoder
+953;Организация: rare;Организация;cat_Организация;OneHotEncoder
+954;"Организация: {""name"": ""DataLearn"", ""address"": null}";Организация;cat_Организация;OneHotEncoder
+955;"Организация: {""name"": ""Helix"", ""address"": null}";Организация;cat_Организация;OneHotEncoder
+956;"Организация: {""name"": ""ИАиВД"", ""address"": ""Учебная улица 10""}";Организация;cat_Организация;OneHotEncoder
+957;Организация: None;Организация;cat_Организация;OneHotEncoder
+958;object: account;object;cat_object;OneHotEncoder
+959;object: alert;object;cat_object;OneHotEncoder
+960;object: application;object;cat_object;OneHotEncoder
+961;object: attack;object;cat_object;OneHotEncoder
+962;object: command;object;cat_object;OneHotEncoder
+963;object: connection;object;cat_object;OneHotEncoder
+964;object: file;object;cat_object;OneHotEncoder
+965;object: flow;object;cat_object;OneHotEncoder
+966;object: log;object;cat_object;OneHotEncoder
+967;object: malware;object;cat_object;OneHotEncoder
+968;object: process;object;cat_object;OneHotEncoder
+969;object: rare;object;cat_object;OneHotEncoder
+970;object: reg_object;object;cat_object;OneHotEncoder
+971;object: resource;object;cat_object;OneHotEncoder
+972;object: service;object;cat_object;OneHotEncoder
+973;object: system;object;cat_object;OneHotEncoder
+974;object: task;object;cat_object;OneHotEncoder
+975;object: translation;object;cat_object;OneHotEncoder
+976;object: user_group;object;cat_object;OneHotEncoder
+977;object: virtual_machine;object;cat_object;OneHotEncoder
+978;object: None;object;cat_object;OneHotEncoder
+979;src: pca0;src;ip_src;PCA
+980;src: pca1;src;ip_src;PCA
+981;src: pca2;src;ip_src;PCA
+982;src: pca3;src;ip_src;PCA
+983;src: pca4;src;ip_src;PCA
+984;src: pca5;src;ip_src;PCA
+985;src: pca6;src;ip_src;PCA
+986;src: pca7;src;ip_src;PCA
+987;src: pca8;src;ip_src;PCA
+988;src: pca9;src;ip_src;PCA
+989;src: pca10;src;ip_src;PCA
+990;src: pca11;src;ip_src;PCA
+991;src: pca12;src;ip_src;PCA
+992;src: pca13;src;ip_src;PCA
+993;src: pca14;src;ip_src;PCA
+994;src: pca15;src;ip_src;PCA
+995;src: pca16;src;ip_src;PCA
+996;src: pca17;src;ip_src;PCA
+997;src: pca18;src;ip_src;PCA
+998;src: pca19;src;ip_src;PCA
+999;src: pca20;src;ip_src;PCA
+1000;src: pca21;src;ip_src;PCA
+1001;src: pca22;src;ip_src;PCA
+1002;src: pca23;src;ip_src;PCA
+1003;src: pca24;src;ip_src;PCA
+1004;src: pca25;src;ip_src;PCA
+1005;src: pca26;src;ip_src;PCA
+1006;src: pca27;src;ip_src;PCA
+1007;src: pca28;src;ip_src;PCA
+1008;src: pca29;src;ip_src;PCA
+1009;dst: pca0;dst;ip_dst;PCA
+1010;dst: pca1;dst;ip_dst;PCA
+1011;dst: pca2;dst;ip_dst;PCA
+1012;dst: pca3;dst;ip_dst;PCA
+1013;dst: pca4;dst;ip_dst;PCA
+1014;dst: pca5;dst;ip_dst;PCA
+1015;dst: pca6;dst;ip_dst;PCA
+1016;dst: pca7;dst;ip_dst;PCA
+1017;dst: pca8;dst;ip_dst;PCA
+1018;dst: pca9;dst;ip_dst;PCA
+1019;dst: pca10;dst;ip_dst;PCA
+1020;dst: pca11;dst;ip_dst;PCA
+1021;dst: pca12;dst;ip_dst;PCA
+1022;dst: pca13;dst;ip_dst;PCA
+1023;dst: pca14;dst;ip_dst;PCA
+1024;dst: pca15;dst;ip_dst;PCA
+1025;dst: pca16;dst;ip_dst;PCA
+1026;dst: pca17;dst;ip_dst;PCA
+1027;dst: pca18;dst;ip_dst;PCA
+1028;dst: pca19;dst;ip_dst;PCA
+1029;dst: pca20;dst;ip_dst;PCA
+1030;dst: pca21;dst;ip_dst;PCA
+1031;dst: pca22;dst;ip_dst;PCA
+1032;dst: pca23;dst;ip_dst;PCA
+1033;dst: pca24;dst;ip_dst;PCA
+1034;dst: pca25;dst;ip_dst;PCA
+1035;dst: pca26;dst;ip_dst;PCA
+1036;dst: pca27;dst;ip_dst;PCA
+1037;dst: pca28;dst;ip_dst;PCA
+1038;dst: pca29;dst;ip_dst;PCA
+1039;Hostname Цели: pca0;Hostname Цели;ip_Hostname Цели;PCA
+1040;Hostname Цели: pca1;Hostname Цели;ip_Hostname Цели;PCA
+1041;Hostname Цели: pca2;Hostname Цели;ip_Hostname Цели;PCA
+1042;Hostname Цели: pca3;Hostname Цели;ip_Hostname Цели;PCA
+1043;Hostname Цели: pca4;Hostname Цели;ip_Hostname Цели;PCA
+1044;Hostname Цели: pca5;Hostname Цели;ip_Hostname Цели;PCA
+1045;Hostname Цели: pca6;Hostname Цели;ip_Hostname Цели;PCA
+1046;Hostname Цели: pca7;Hostname Цели;ip_Hostname Цели;PCA
+1047;Hostname Цели: pca8;Hostname Цели;ip_Hostname Цели;PCA
+1048;Hostname Цели: pca9;Hostname Цели;ip_Hostname Цели;PCA
+1049;Hostname Цели: pca10;Hostname Цели;ip_Hostname Цели;PCA
+1050;Hostname Цели: pca11;Hostname Цели;ip_Hostname Цели;PCA
+1051;Hostname Цели: pca12;Hostname Цели;ip_Hostname Цели;PCA
+1052;Hostname Цели: pca13;Hostname Цели;ip_Hostname Цели;PCA
+1053;Hostname Цели: pca14;Hostname Цели;ip_Hostname Цели;PCA
+1054;Hostname Цели: pca15;Hostname Цели;ip_Hostname Цели;PCA
+1055;Hostname Цели: pca16;Hostname Цели;ip_Hostname Цели;PCA
+1056;Hostname Цели: pca17;Hostname Цели;ip_Hostname Цели;PCA
+1057;Hostname Цели: pca18;Hostname Цели;ip_Hostname Цели;PCA
+1058;Hostname Цели: pca19;Hostname Цели;ip_Hostname Цели;PCA
+1059;Hostname Цели: pca20;Hostname Цели;ip_Hostname Цели;PCA
+1060;Hostname Цели: pca21;Hostname Цели;ip_Hostname Цели;PCA
+1061;Hostname Цели: pca22;Hostname Цели;ip_Hostname Цели;PCA
+1062;Hostname Цели: pca23;Hostname Цели;ip_Hostname Цели;PCA
+1063;Hostname Цели: pca24;Hostname Цели;ip_Hostname Цели;PCA
+1064;Hostname Цели: pca25;Hostname Цели;ip_Hostname Цели;PCA
+1065;Hostname Цели: pca26;Hostname Цели;ip_Hostname Цели;PCA
+1066;Hostname Цели: pca27;Hostname Цели;ip_Hostname Цели;PCA
+1067;Hostname Цели: pca28;Hostname Цели;ip_Hostname Цели;PCA
+1068;Hostname Цели: pca29;Hostname Цели;ip_Hostname Цели;PCA
+1069;Hostname атакующего: pca0;Hostname атакующего;ip_Hostname атакующего;PCA
+1070;Hostname атакующего: pca1;Hostname атакующего;ip_Hostname атакующего;PCA
+1071;Hostname атакующего: pca2;Hostname атакующего;ip_Hostname атакующего;PCA
+1072;Hostname атакующего: pca3;Hostname атакующего;ip_Hostname атакующего;PCA
+1073;Hostname атакующего: pca4;Hostname атакующего;ip_Hostname атакующего;PCA
+1074;Hostname атакующего: pca5;Hostname атакующего;ip_Hostname атакующего;PCA
+1075;Hostname атакующего: pca6;Hostname атакующего;ip_Hostname атакующего;PCA
+1076;Hostname атакующего: pca7;Hostname атакующего;ip_Hostname атакующего;PCA
+1077;Hostname атакующего: pca8;Hostname атакующего;ip_Hostname атакующего;PCA
+1078;Hostname атакующего: pca9;Hostname атакующего;ip_Hostname атакующего;PCA
+1079;Hostname атакующего: pca10;Hostname атакующего;ip_Hostname атакующего;PCA
+1080;Hostname атакующего: pca11;Hostname атакующего;ip_Hostname атакующего;PCA
+1081;Hostname атакующего: pca12;Hostname атакующего;ip_Hostname атакующего;PCA
+1082;Hostname атакующего: pca13;Hostname атакующего;ip_Hostname атакующего;PCA
+1083;Hostname атакующего: pca14;Hostname атакующего;ip_Hostname атакующего;PCA
+1084;Hostname атакующего: pca15;Hostname атакующего;ip_Hostname атакующего;PCA
+1085;Hostname атакующего: pca16;Hostname атакующего;ip_Hostname атакующего;PCA
+1086;Hostname атакующего: pca17;Hostname атакующего;ip_Hostname атакующего;PCA
+1087;Hostname атакующего: pca18;Hostname атакующего;ip_Hostname атакующего;PCA
+1088;Hostname атакующего: pca19;Hostname атакующего;ip_Hostname атакующего;PCA
+1089;Hostname атакующего: pca20;Hostname атакующего;ip_Hostname атакующего;PCA
+1090;Hostname атакующего: pca21;Hostname атакующего;ip_Hostname атакующего;PCA
+1091;Hostname атакующего: pca22;Hostname атакующего;ip_Hostname атакующего;PCA
+1092;Hostname атакующего: pca23;Hostname атакующего;ip_Hostname атакующего;PCA
+1093;Hostname атакующего: pca24;Hostname атакующего;ip_Hostname атакующего;PCA
+1094;Hostname атакующего: pca25;Hostname атакующего;ip_Hostname атакующего;PCA
+1095;Hostname атакующего: pca26;Hostname атакующего;ip_Hostname атакующего;PCA
+1096;Hostname атакующего: pca27;Hostname атакующего;ip_Hostname атакующего;PCA
+1097;Hostname атакующего: pca28;Hostname атакующего;ip_Hostname атакующего;PCA
+1098;Hostname атакующего: pca29;Hostname атакующего;ip_Hostname атакующего;PCA

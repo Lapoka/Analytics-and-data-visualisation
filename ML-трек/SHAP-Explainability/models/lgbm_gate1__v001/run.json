@@ -1,0 +1,339 @@
+{
+  "run_id": "r20261101-0856_exp_001_baseline_c1de67ab",
+  "config": {
+    "defaults": {
+      "schema_version": 1,
+      "paths": {
+        "data_root": "..",
+        "datasets_dir": "datasets",
+        "features_dir": "features",
+        "runs_dir": "runs",
+        "models_dir": "models",
+        "reports_dir": "reports",
+        "decisions_dir": "decisions"
+      },
+      "io": {
+        "csv_encoding": "utf-8-sig",
+        "csv_sep": ";",
+        "parquet_compression": "zstd",
+        "parquet_version": "2.6"
+      },
+      "logging": {
+        "level": "INFO"
+      },
+      "limits": {
+        "shap_sample": 2000,
+        "pdp_background": 300
+      }
+    },
+    "dataset": {
+      "name": "ds_2025-06_2025-08",
+      "version": 1,
+      "description": "Окно текущей конфигурации SOC: с июня 2025 карточки идут только от Ankey SIEM NG, обогащение (Вендор/Алерт/Значение Инцидента) заполнено на 0.67-1.00. С сентября 2025 обогащение деградирует, октябрь-ноябрь - вне окна.\n",
+      "source": "Qlik/Data/2_5/Parquet/Gen/iavd_ml_dataset.parquet",
+      "source_sha256": "auto",
+      "filters": {
+        "verdict_in": [
+          "Решён",
+          "False Positive"
+        ],
+        "rule_not_null": true,
+        "vendor_not_in": [
+          "Ручной ввод"
+        ]
+      },
+      "window": {
+        "from": "2025-06-01",
+        "to": "2025-08-31"
+      },
+      "target": {
+        "column": "Вердикт",
+        "positive": "Решён"
+      },
+      "time": {
+        "column": "Создан",
+        "first_event": "Время первого события",
+        "last_event": "Время последнего события",
+        "drop_month": true,
+        "keep": [
+          "hour",
+          "dayofweek",
+          "weekend"
+        ]
+      },
+      "notes": "Смена режимов в датасете подтверждена данными: ноя-2024..май-2025 - ранняя опытная эксплуатация (Организация почти не заполняется, базовая доля 2.7-6.7 %), июн-авг 2025 - стабильная конфигурация (базовая доля 13.0 %).\n"
+    },
+    "features": {
+      "name": "fv_gate1",
+      "version": 1,
+      "description": "Версия вектора после гейта: убраны политические прокси (SLA), маркер периода (month), дубликаты (Наименование ~ Значение по типу ~ Тип инцидента), мёртвые в схеме 2.5 поля (FilePath, FileName, Количество инцидентов, Типы угроз). Добавлен числовой слой (26 производных).\n",
+      "fields": {
+        "categorical": [
+          "Наименование",
+          "categoryMain",
+          "categoryHigh",
+          "categoryLow",
+          "Пиктограмма IRP",
+          "Критичность",
+          "Критичность инцидента в источнике",
+          "Источник инцидента",
+          "Вендор из сием",
+          "Конвейер SIEM",
+          "Организация",
+          "object"
+        ],
+        "text": [
+          "CMDLINE",
+          "Команда",
+          "commandName",
+          "processName",
+          "Имя родителя процесса",
+          "Путь родителя процесса",
+          "ProcessPath",
+          "object.name",
+          "objectValue",
+          "objectLinks",
+          "suser",
+          "duser",
+          "Алерт"
+        ],
+        "ip": [
+          "src",
+          "dst",
+          "Hostname Цели",
+          "Hostname атакующего"
+        ],
+        "numeric_base": [
+          "event_duration_s",
+          "create_lag_s",
+          "event_age_days"
+        ],
+        "numeric_len": [
+          "len_src",
+          "len_dst",
+          "len_suser",
+          "len_duser",
+          "len_CMDLINE",
+          "len_Команда",
+          "len_commandName",
+          "len_processName",
+          "len_FilePath",
+          "len_FileName",
+          "len_objectLinks",
+          "len_Алерт",
+          "len_Значение Инцидента (группировка)",
+          "len_Значение Атаки (группировка)"
+        ],
+        "derived": [
+          "n_rules",
+          "is_business_hours",
+          "is_night",
+          "alert_chars",
+          "alert_words",
+          "cmd_chars",
+          "cmd_words",
+          "cmd_entropy",
+          "cmd_flags",
+          "cmd_has_url",
+          "cmd_has_b64",
+          "cmd_has_pipe",
+          "path_depth",
+          "path_in_temp",
+          "ip_count_src",
+          "ip_count_dst",
+          "src_is_private",
+          "dst_is_private",
+          "dst_external_count",
+          "host_depth",
+          "host_is_server",
+          "has_suser",
+          "has_duser",
+          "has_malicious",
+          "freq_Наименование",
+          "freq_Вендор"
+        ]
+      },
+      "exclude": [
+        {
+          "field": "SLA по взятию в работу Атаки",
+          "reason": "политика, дрейф, в тесте константа (98 %)"
+        },
+        {
+          "field": "SLA по устранению Атаки",
+          "reason": "политика, дрейф"
+        },
+        {
+          "field": "Создан_month",
+          "reason": "маркер периода (базовая доля 2.7-27.6 % по месяцам)"
+        },
+        {
+          "field": "Значение Инцидента (группировка)",
+          "reason": "V=0.953 с dst, 0.988 с src"
+        },
+        {
+          "field": "Значение Инцидента (группировка по типу)",
+          "reason": "V=0.917 с Наименование"
+        },
+        {
+          "field": "Тип инцидента",
+          "reason": "V=0.87 с Наименование"
+        },
+        {
+          "field": "Правило корреляции SIEM",
+          "reason": "V=0.998 с Наименование; используется для n_rules"
+        },
+        {
+          "field": "FilePath",
+          "reason": "заполнено 0-2 % в схеме 2.5"
+        },
+        {
+          "field": "FileName",
+          "reason": "заполнено 0-2 % в схеме 2.5"
+        },
+        {
+          "field": "Количество инцидентов",
+          "reason": "0 % в размеченных карточках 2.5"
+        },
+        {
+          "field": "Файловый ресурс",
+          "reason": "0.07-0.42, дублирует FileName/FilePath"
+        },
+        {
+          "field": "Имя файла-IRP",
+          "reason": "0.07-0.42, дублирует FileName/FilePath"
+        },
+        {
+          "field": "Типы угроз",
+          "reason": "заполнено 0.3 %"
+        },
+        {
+          "field": "Список вредоносных команд",
+          "reason": "1.5 %; используется как флаг has_malicious"
+        },
+        {
+          "field": "Привилегии аккаунта",
+          "reason": "0.01-0.19; кандидат на возврат после ablation"
+        }
+      ],
+      "params": {
+        "tfidf": {
+          "max_features": 50,
+          "min_df": 5,
+          "token_pattern": "(?u)\\b[\\w\\-\\.]{2,}\\b",
+          "ip_token_pattern": "[^\\s]+"
+        },
+        "pca": {
+          "n_components": 30
+        },
+        "rare_threshold": 0.001,
+        "quantile_n": 1000
+      },
+      "gate": {
+        "fill_min": 0.3,
+        "dominant_share_max": 0.99,
+        "drift_max": 0.25,
+        "v_max": 0.8
+      }
+    },
+    "preprocess": {
+      "name": "pp_std",
+      "version": 1,
+      "description": "Стандартный препроцессинг: календарные признаки из даты создания, квантильное масштабирование чисел, TF-IDF по текстовым полям, one-hot по категориям с группировкой редких, TF-IDF+PCA по сетевым полям.\n",
+      "steps": {
+        "datetime": {
+          "enabled": true
+        },
+        "numeric": {
+          "scaler": "quantile",
+          "output_distribution": "uniform"
+        },
+        "text": {
+          "vectorizer": "tfidf"
+        },
+        "categorical": {
+          "encoder": "onehot",
+          "handle_unknown": "ignore",
+          "group_rare": true
+        },
+        "ip": {
+          "vectorizer": "tfidf",
+          "reducer": "pca"
+        }
+      }
+    },
+    "model": {
+      "name": "lgbm_base",
+      "version": 1,
+      "algo": "lightgbm",
+      "params": {
+        "n_estimators": 600,
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.5,
+        "min_child_samples": 20,
+        "random_state": 42,
+        "deterministic": true,
+        "force_row_wise": true,
+        "n_jobs": 8,
+        "verbose": -1
+      }
+    },
+    "experiment": {
+      "experiment": "exp_001_baseline",
+      "hypothesis": "На окне 2025-06..08 модель LGBM на векторе fv_gate1 даёт ROC-AUC >= 0.88 и F2 >= 0.75 при пороге, выбранном по max F2 на валидации.\n",
+      "success_criteria": {
+        "auc_test_min": 0.88,
+        "f2_test_min": 0.75
+      },
+      "split": {
+        "strategy": "stratified",
+        "stratify_by": [
+          "month",
+          "verdict"
+        ],
+        "ratios": [
+          0.7,
+          0.15,
+          0.15
+        ],
+        "seed": 42
+      },
+      "thresholds": {
+        "primary": "max_f2_val",
+        "also_report": [
+          0.5
+        ]
+      },
+      "explain": {
+        "shap_sample": 2000,
+        "importance_by_source": true,
+        "pdp_features": [
+          "create_lag_s",
+          "event_age_days",
+          "alert_words",
+          "cmd_flags",
+          "create_lag_s"
+        ],
+        "lime": {
+          "enabled": false,
+          "method": "lime_lite",
+          "seeds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "k": 10
+        }
+      },
+      "notes": "Базовый прогон: проверка гипотезы о качестве на свежем окне и получение первого gate_report/flux важности.\n"
+    },
+    "config_sha256": "C1DE67AB06E964FD16FC904A697D3F3EB676656EFE01EBF26B6B46F199786D3A"
+  },
+  "metrics": {
+    "tau": 0.019258739887821837
+  }
+}

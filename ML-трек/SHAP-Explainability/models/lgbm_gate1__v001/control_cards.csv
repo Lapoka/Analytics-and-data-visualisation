@@ -1,0 +1,6 @@
+﻿EntityId;y_true;expected_proba;outcome;note
+509589;1;1.0;TP;TP
+508933;0;0.999955;FP;FP
+495431;1;2e-06;FN;FN
+493091;0;0.0;TN;TN
+519103;0;0.018696;TN;TN
