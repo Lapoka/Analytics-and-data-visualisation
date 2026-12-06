@@ -10,7 +10,7 @@
 
 ## Как запустить
 
-1. Откройте приложение в Qlik Sense Desktop.
+1. Скачайте файл приложения `.qvf` из [релиза](https://github.com/Lapoka/Analytics-and-data-visualisation/releases/tag/v1) и откройте его в Qlik Sense Desktop.
 2. Проверьте, что подключение `RootIAVD` указывает на папку с витринами `data/5/Parquet/Gen/` и `data/2_5/Parquet/Gen/`.
 3. Выполните перезагрузку данных (**Загрузить данные** / Reload).
 4. На листе **`SHAP-анализ`** выберите:
